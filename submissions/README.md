@@ -1,6 +1,6 @@
 # Submission packages
 
-Each directory holds the original material and the review of one dated submission. The current package is [OpenAI, 28 October 2026](openai-20261028/README.md).
+Each directory holds the original material and the review of one dated submission. Current packages are [OpenAI, 28 October 2026](openai-20261028/README.md) and [Pierre Lamy (`pierre427`), 14 December 2026](pierre427-20261214/README.md).
 
 Use a stable directory name such as `openai-20261028` or `author-YYYYMMDD`. Use the date that identifies the submission, and document any distinction between that date and its receipt or import date. A later submission gets a separate directory even when it shares much of its source with an earlier one.
 
