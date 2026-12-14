@@ -4,6 +4,2370 @@
   "package": "pierre427-20261214",
   "files": [
     {
+      "path": "submission/math_ir/.gitignore",
+      "sha256": "fde850d24186b6e99c8c0debd641fb3ab85198b109eb66f71a1fea02bd6ea1b3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Bridge/CompactGroupOSInstantiationBridge.lean",
+      "sha256": "7114248ed317cb350da02da9279e3afb58ec6f2534d8b6aaa00bab5fdf1819a3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Bridge/CompactHaarBridge.lean",
+      "sha256": "3eca73d08c46ba81ac1ee4161264940a27a9f801cadb4b6cca8d68c104a10017"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Bridge/GramCompression.lean",
+      "sha256": "ca5d07954402a1652d4bb380e0aa06888607be8742464bcc9cbc347f2b83ca38"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Bridge/GramSecondMomentRank.lean",
+      "sha256": "ea4865805cd35a386b62bb7abc9b7b5b8a1995c44c424aad75730318636b97a6"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Bridge/GroupComplexBridge.lean",
+      "sha256": "772d4ce1bc71c877c494e581f4a02b67d70690b11acea7647b7ea2ef5ef66129"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Bridge/HouseCertificateLowering.lean",
+      "sha256": "08cb1610fddcaf61638e92b263c6f7160e40fa04f786e5496bf595f175ba501f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Bridge/MatrixPSDBridge.lean",
+      "sha256": "ccbde2a5eb4149fd2c6739a59f82201eb5fff25156b7af93c629c3e5443529a8"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Bridge/MeasureDensityTransport.lean",
+      "sha256": "9496da77732abc3a2eb1dc3a4ce37ae6d3530bcea3229f373058f2bb367c9951"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Bridge/OSHilbertAndPeterWeylBridge.lean",
+      "sha256": "8465691c0f48166f4a7420319e77e6ca8fcef8bd6002a8343081af3810df562b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Bridge/OperatorWordGramAndCHSH.lean",
+      "sha256": "d3375bc7397da146c09c99825651b330a590a164297529abb554ccc91dab52cc"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Bridge/PolynomialSOSBridge.lean",
+      "sha256": "0ffcb74ed1f862e53779b8e737a7204b8ced8b73ef13f836608863ae603ef9c2"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Bridge/S3SchwingerDysonIntegralBridge.lean",
+      "sha256": "ff3c3a4bb90a78880e5df14b7d96136289da3f388d426eb04c2435ab9dccfec9"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Bridge/SpectralSchattenBridge.lean",
+      "sha256": "b78e1fa826a6c76774a3cc68b5c21af9453cc6c494bd3e6a5e9693dcc863f2d6"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Core/RealTanh.lean",
+      "sha256": "ead7e0d50ce6aee7b363d041c31919c697cb799aabd1066a634766b842b2be9b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Core/Schema.lean",
+      "sha256": "2d5d55f7a75d478b7cf1a3a93e22d7c822eb8b47c7ce73817e18fc86a85c16d8"
+    },
+    {
+      "path": "submission/math_ir/MathIR/LQG/BFTheoryAndPonzanoReggeBridge.lean",
+      "sha256": "129de355bd05ee6ffae47e2f39e01b51520da4b0563c97ba621a315cb19b1545"
+    },
+    {
+      "path": "submission/math_ir/MathIR/LQG/KinematicalHilbertAndSpinNetworks.lean",
+      "sha256": "67a9f12f564b09005793d86880772e079169849caf5939c3dd6b18944a5eeaec"
+    },
+    {
+      "path": "submission/math_ir/MathIR/StatMech/AveragedSeamDeterminant.lean",
+      "sha256": "54b5d809349c46c87ce9afcfe44b7401ebc4a2738325a26503590118d7f393ee"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Techniques/BlockDynamicsGap.lean",
+      "sha256": "295a47a334942416db4b14a4187ce29bfa5b0e08e128d4ab6043b44319121f93"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Techniques/CoarseRicciGap.lean",
+      "sha256": "5ac98df5403d89cf88350717ad80bdc5c5adc5ef458b8f121e98bcf62acec3eb"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Techniques/FiniteFunctionalInequalities.lean",
+      "sha256": "5c0520c562cb79599bf91550db3f8b4d5c0e63016d235f15b1f3316d9abe42dc"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Techniques/FiniteGapTVMixing.lean",
+      "sha256": "d3982349e90639f83139e14bffa12e368c633124876390b6c87116002f38eef8"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Techniques/HarrisWeightedContraction.lean",
+      "sha256": "84a7408f3f44a609cb2ba60217acd1f683377a4fb7810fc149ce29ea51c22e26"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Techniques/MvPolynomialLebesgueNull.lean",
+      "sha256": "8fcf2765b509667ea0da2279102eae1254f81099d678120810490ee4e0588a48"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Techniques/OttoReznikoffPoincare.lean",
+      "sha256": "07707eefe508ec25ad29adb33d8f00d97fc6ba5655d4d4ea430a188212b92cd2"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/ConvergenceL1Subseq.lean",
+      "sha256": "48355df6f9e7a5f75b846f615a567980937f27b9d89b03092534b813f2e4ca5e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/EfronStein.lean",
+      "sha256": "ec0ed6d5f9b7f10f5e925069bba2926479b364007d5ee38009c8c7d3e99a857c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianLSI/BernoulliLSI.lean",
+      "sha256": "e71775cde4eb5a725145aa85226ef38bdd2169d84c9dcd726c8db486596231b1"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianLSI/DualEntApp.lean",
+      "sha256": "ed3605bd697e98cbfb5b17e58250fb90137861de463420fa5b02e4e2adf96c0c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianLSI/DualityEntropy.lean",
+      "sha256": "0e28edc56717a250eff5a6e02d22073b23cfb1bb6ba89a9ee655dc57d2fa6a03"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianLSI/Entropy.lean",
+      "sha256": "dfa26f1fc7b51061e3ed7dd0445073b645ff1feb887d93075801c5725fb2a9a5"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianLSI/OneDimGLSI.lean",
+      "sha256": "41f0df655dbd98664e64d503e31afb19b42926c7b97ea183c71b3d2c58183432"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianLSI/OneDimGLSICompSmo.lean",
+      "sha256": "10bc7a30d030edb543202f8b664d518273fce4cbe8d11e04eafb3a8bc9d386db"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianLSI/SubAddEnt/Basic.lean",
+      "sha256": "87d883f1624c35baf15f7712cca3e6b4349d8bb6988d392f67f6954c166cd235"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianLSI/SubAddEnt/Decomposition.lean",
+      "sha256": "41960d44f963687ce828f0058cd7a7b8a58a16a1de400c92a53e38686d180344"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianLSI/SubAddEnt/Subadditivity.lean",
+      "sha256": "d4ebc0b2678056fc6b1a2414ae95a03f5afec2a72fe436ffb51346cf373e5a82"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianLSI/TensorizedGLSI.lean",
+      "sha256": "680f147a40ac8763602a1ea40b12c79c75a86ff179a8fa826ff61fee2e3f66bd"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianLSI/TwoPoint.lean",
+      "sha256": "90ede2b6767c096fbf4aadcbbd0f0736642c785df4d767bf3d076625022913b3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianLipConcen.lean",
+      "sha256": "46532f536bf52eb844e8c8a3e70d54ccacfecb419b2d6349b716f2344355d307"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianMeasure.lean",
+      "sha256": "3dea786b9f1c3e5577d17193e557dc94f6b84e2da5400fb99b4b313a56b749b3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianPoincare/EfronSteinApp.lean",
+      "sha256": "9906e8b0804935c9a7c0aadb9d62c34b7eb7447e4413cf1d5cc61f8623938ef9"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianPoincare/LevyContinuity.lean",
+      "sha256": "2c6adc95c56734d0d7b464575cc5f9479d667691df0f733db0917449ac8d82ec"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianPoincare/Limit.lean",
+      "sha256": "22ff4b9538d107749283e22674031c42fd203744788d13c376abf99c280948d7"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianPoincare/RademacherApprox.lean",
+      "sha256": "ca852b4069dfc39e9d5d1ebdddaedab7436a4a74802cb79f19bb43696bd4dc25"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianPoincare/TaylorBound.lean",
+      "sha256": "cd1b3519ea26966eae26d638b16d7d832fb1b49e5ce891ad6cc1b83acc54fb16"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianSobolevDense/Cutoff.lean",
+      "sha256": "c2a5c9bc5aa912120f9d575b4b529fdc9ecd71b0e4e03440494831be24099b0e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianSobolevDense/Defs.lean",
+      "sha256": "7aa322977942ae02a32949c54528f27079df48d1fa360a4c2db577d90bf5dab0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianSobolevDense/Density.lean",
+      "sha256": "490e6a00a3bd18a67b9c290fa0453dc7a96f012e1991f7c5d8cb39cabc3fd7e3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianSobolevDense/LipschitzMollification.lean",
+      "sha256": "3ccf5f678f16085fddd551d3f78517e1e8cbcf3a41b3cee3debb9ca4d0b92121"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/GaussianSobolevDense/Mollification.lean",
+      "sha256": "3f7419879d13947371a13d6435e74ed3f1b51d93750bfff7bc41f1a7e1bece04"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/HansonWright.lean",
+      "sha256": "3bdeab0e5e86b774ddeafd31fc51039ce60c935f256e3bc450f985355784e441"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/LipschitzProperty.lean",
+      "sha256": "b4d2e0d2831e93091ffc0434822260c76e1add5ae51bb1ba74122e0eab6f459e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/MeasureInfrastructure.lean",
+      "sha256": "cd865bb574ceedb051da0a8ccd135538a018a593fe67969c59010c66424aa066"
+    },
+    {
+      "path": "submission/math_ir/MathIR/Vendor/SLT/SubGaussian.lean",
+      "sha256": "30e3539ae4466a06c37d9ae1671f2d9d05b89b3027b4d73e8db1feb584cc989c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/AllOrderCharacterFactorialKPBridge.lean",
+      "sha256": "f8de38a4a4bb114136ab5227b5943ff4307edf57dc41ea9fb7d114c2ca55bc7d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/Anisotropic4DLayerPerturbationMassGapBridge.lean",
+      "sha256": "2e425bf1b52f88bc7b0abba2e455da19ed3cebb59180e8ba25763f916883dcd7"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/Anisotropic4DWilsonTransverseAreaLawBridge.lean",
+      "sha256": "6f9daee7b84c3b4eabbfbe654fd7089db022d69508dc88e7ecce605859702ef4"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/AnisotropicUniformGapAndBlockMixingBridge.lean",
+      "sha256": "ffe0ed9d815214ed688b2c9c126fbd92e749000d2bc8a97a255aeee647e53f6d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanAsymptoticFreedomToStrongCouplingBridge.lean",
+      "sha256": "34a92d1512dc7c90a24bd318bed39866d9054aaa1a1a019bc7b22629612f1101"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanBackgroundFieldFluctuationRG.lean",
+      "sha256": "8e0646afe14e1eee121b9b1b36dce4fa45b7174d4f86e8752818017dfc94208c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanBlockExteriorSensitivity.lean",
+      "sha256": "1b08cb9057e38b0dec04e068600eaac7bbfe29e100df50bef53a8388bbd05e97"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanBlockMomentNormalization.lean",
+      "sha256": "8f5aed479d64988c36e27ff87304ecb20ddf216de5b2b476b02f6d12039efb3e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanBlockRestrictedExteriorSensitivity.lean",
+      "sha256": "4bad20e03f88c0af8fa762200b994369afc1a2a12d1509ce185804daa0520139"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanBlockWeightedSensitivity.lean",
+      "sha256": "56da417415d44d4b50df7aa2abcafedcfa93a3cb3a818f7dced880ae7706a098"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanBulkExteriorScreeningBridge.lean",
+      "sha256": "f7ef4241bc8788fc6712b98e2dcd818feea256433dca2394b94fa3d89fc83341"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanBulkScreeningToRS7Bridge.lean",
+      "sha256": "c1d2fdc7aa9ef8a41fe6af717b2aa6ab9b441390686ec2a07ba5586b54bc53aa"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanCollarEtaColScalingBridge.lean",
+      "sha256": "20acfb8becc5a67e662522eec1585e94da8149dfd182beeeaabce05bad28c6c4"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanCollarPlaqToBERegularityBridge.lean",
+      "sha256": "429c8e47c2361de241dc69fcc82e618e928f602aff9e52983f02e3256f86ecb3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanCombesThomasPropagatorAndSchurDetBridge.lean",
+      "sha256": "0090397e8e6c4aeb570ebd5cd3fd69dd3791b852b55efcbe4053d8774a0993a6"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanCoupledMultiBlockRGContractionBridge.lean",
+      "sha256": "dfbf324b577bab30edacdb57ab787f111038a7fbc13c911b1daebe10a83c9a19"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanExteriorCovarianceCoupling.lean",
+      "sha256": "59ccdf68af9755464bc8b7ee7433b379a108b9631c0d5d293e011b3c0bf01a6e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanGaussianConcentration.lean",
+      "sha256": "03f248ce83c3303114aae61a23f4ec8fa629939cf9101d30da323f2112c9f8ba"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanGaussianEventComparison.lean",
+      "sha256": "a40b54d8b5bb14936401b3e7b41b2e8ad323626d397b7e1898b8a1f302a80430"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanHaarCubicBall.lean",
+      "sha256": "c2e9475c65e5dd1d02dc039fcb7f6e1fb64f0a0288d471374687901336e0b951"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanInterface.lean",
+      "sha256": "05aaec6a1e6130f467d61799a16d9bf847ad29fee3137ac43d98e3744106d0ef"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanMultiScaleAFSummabilityBridge.lean",
+      "sha256": "cd779f58ec77ed1e86799183bfb12aabc7991c09600eb58127a31673f56d5c2c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanMultiScaleChartPropagationBridge.lean",
+      "sha256": "c48bf657bef7417d1868a8bb32b2f46cd5cb840f948293792fd872db20c356dc"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanMultiScaleIRMatchingBridge.lean",
+      "sha256": "cfac2acf6cbc038f9808722a913626fbad49f04a99ff8fbf1b1f9412b48ed74f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanMultiScaleNonVacuousWitnessBridge.lean",
+      "sha256": "b425b53772085b1b5164140ef9b8ad9b9222899afa28c127082557f1b16f5a42"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanMultiscaleSmallLargeFieldPartition.lean",
+      "sha256": "d56efefcb21a2a20451ca4aae777fb0882d4feada657d7a6fb53c46313d12a72"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanOttoReznikoffToRS7Bridge.lean",
+      "sha256": "8a86f709081dcbdefe2125302ef0445e80492f376a650c3e30a63c5110a8192a"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanRS7ToGroundedMassGapBridge.lean",
+      "sha256": "e49a8f6e3e61296d6fd9becd3a96acb66a8e2999f96415d1b51a4b58f29b4478"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanRestrictedScreeningToRS7Bridge.lean",
+      "sha256": "f589fae70d5fcf5e82d69d0711b44bcf25b6058e59e4aeb9f332604c3f3f4336"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanSmallFieldHaarBallVolume.lean",
+      "sha256": "a1d676c1cb9a88432a85302716ad4718ed301d50c9fb991bc31c96aae80c8d51"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanSmallLargeFieldRGBridge.lean",
+      "sha256": "48cece0c2595501ebf47cb9f896033936bffd784f1b38956f331452fac6709ee"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage10BoundedExteriorResponse.lean",
+      "sha256": "edf0c2a6341e7b52a07d20dbc2ae7df0a5f69166cf27db953647ac8e5a3cb57f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage10Collar.lean",
+      "sha256": "ad4699acfd39a71dbf7659153fcc35a467f766e69c51c5fac36bee3edf3541da"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage11CoarseGauge.lean",
+      "sha256": "37a9eabf37e671cbae2dea9cdf6230663c4a1adc6062644f2ff753d6c5228b0b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage12Bootstrap.lean",
+      "sha256": "53a2e53b17d3c9e7d78a1e2f6325c4fdb1bc51f4122edab799e39b7aef851350"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage13TypicalLocal.lean",
+      "sha256": "0a4d7e1f52fbdb2f03d69c28f34cc5f3168a762a2467b465e8be9bf90772b3b8"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage14PrescribedLocal.lean",
+      "sha256": "2a91a8cdcdd9ee21aee6efdcfc604f7595549e11f409c89eb408c4950f365828"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage15Extension.lean",
+      "sha256": "f199550a4ce09423532dc1309dd751313038e54a22c540413647524a610af7c3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage15RealDLR.lean",
+      "sha256": "3b7da25310af26d3cbf8b5fd9aeabdc38bdbf901ff1b302da1eade71ff41de13"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage15SeparatedBlocks.lean",
+      "sha256": "6eb544ccd2b116a965fd4a93245f6ee9c21cca7495729d5677d03ade43f9ee60"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage15To17ContinuumOSBridge.lean",
+      "sha256": "c22294417475d612d5e0a793f8f7fb368f5d06dfb20a01b994f47762a73bcd7c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage16SmallField.lean",
+      "sha256": "60f6c3dfe16c94674abfb674490c9d59d80f22474ddc8a797b10291066d22dd7"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage17BackgroundField.lean",
+      "sha256": "f94324314108d5e8d1859fa9a9e2b31bae77f7411f5f3ac4a760db4d45bcd047"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage1BlockPropagator.lean",
+      "sha256": "0ca4e9832c54ae9e288504df9802839c5a4d2982b395bd926b2dd264f0419ce6"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage2FreeGaussianRG.lean",
+      "sha256": "55a16add0e54a268c3bfe58d50796d0fa16f013bedcb82507690f625bc178291"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage2MultiscalePropagator.lean",
+      "sha256": "4fa04ae93063ea8e1c2b24ec99cfd0aa7c4ef40df118b06b457856be95f57935"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage3BackgroundField.lean",
+      "sha256": "b9d3711baf239e52d4f578255e0fd42969b673b2e563721162e0847765437e64"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage4Regularity.lean",
+      "sha256": "a8769b9bb28a0ffe8365dbd56e89690415a40bceba3feeeee31e105e08eed1a3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage5CoarseConditional.lean",
+      "sha256": "74ddc22999ef1ae07dd3586526a338a72bd817b63bc7cb8782b1a0b0ee24f97b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage6AxialBridge.lean",
+      "sha256": "042243674d3d54fe0c2f22bcd8d087a6240026cc1646cd40a5c4a308ce1e0b7d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage7ExactDensity.lean",
+      "sha256": "9117a8f879fdbda51dd186cf4dc17aba29cebcd3cda8e0b549720c3a15ff1941"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage8LocalBridge.lean",
+      "sha256": "1dce349ea46ff6c187d722b62c962d46164450a4a1d384ccd81760f048e694d0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage8RestrictedPrecisionDecay.lean",
+      "sha256": "b18dacb84e322b953a59c68be8b1725fafd1dd1531554f4e748f7de12585ed70"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage9CovarianceComparison.lean",
+      "sha256": "b789733a3846b9133540a7bc9e9221eff135b91f467264fe2c6909a93e2d6543"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage9ExteriorBridge.lean",
+      "sha256": "6e0beebe20b7e994a8ae2238760a6fd58da4f7dffb220339df1a8483cd61242b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanStage9ExteriorResponse.lean",
+      "sha256": "4f724a48153c903a2ecb98f4841c9b29541326cd5e801a2cee45ea12ae242fe5"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanTypicalCoarseFieldCollarMarkovBridge.lean",
+      "sha256": "4a8a1230cc0f085c3c746cd3e73b37c38e03c54f8cb88ae4ee6fd720af224913"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanTypicalCoarseGoodBlockFractionBridge.lean",
+      "sha256": "87e8e67ee53d59747d3041a1a9ab725230ea0aa4b5aa30fe98dd6f5c4ad45923"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanTypicalCoarseGoodSetGBridge.lean",
+      "sha256": "4039e671d1adc58ed5f43ad7fecd766effa4ed3f2e4422bbc6f003b7e9b57cbb"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanWallBreakerMasterBridge.lean",
+      "sha256": "96ef273092536ea27c392f79b24c5fd125bc08f527ae3dafe05699df221b68a7"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BalabanWilsonChartConcentration.lean",
+      "sha256": "1a23daca9c048dbf8aa2112da40af690ee69b4af52c5216a4097ef23e4bfc6d3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinConcreteGaussianTail.lean",
+      "sha256": "e38f7e0ebabde1d09a27e19007236924083d1978d364f1dc37ad67727d2f51bc"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinCorrelatedCumulantDischarge.lean",
+      "sha256": "fe91cd5d35f00a6d4be048d4aae841e8e7fd6e4da86c4489dae085b456bcc440"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinCorrelatedGaussianTail.lean",
+      "sha256": "3dd0ebb4668bd0456f10f95ef56a5bee1640f8f8d80c5077540047230621c39c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinSingleCellFluctuationIntegral.lean",
+      "sha256": "1ad2a9a4bb3039b61cad70e66d7a08b0d7fee11e6bb7398040047c4eebbe4a51"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinSmallFieldExtraction.lean",
+      "sha256": "658f474719a322649a368154be24ecb31892e9a21f0e5f5860531269fe452772"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinSmallFieldGaussian.lean",
+      "sha256": "06af212c77a069c8ec19fd55b1a424481c5351c8ae1de9fd7484b8b8c2eb636a"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinSmearedExtraction.lean",
+      "sha256": "dceefa7d370881d8dad6e9b98543c19719b61048cf76a093ebad4960ff649d37"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinWilsonFullSmallFieldMasterBridge.lean",
+      "sha256": "ee585d9c866dcae72bd9f01d3984709f1aab8a1ef2676f0cea6479846ed6a166"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinWilsonGaussianTreeIntegralBridge.lean",
+      "sha256": "16aa169189131a082fbc3403b73508ae1a54cf926e099526151bfb2cd6bea75d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinWilsonHaarMixedDerivatives.lean",
+      "sha256": "cfdc79056a1c2d30e9aa3bde299a536e03cbbf7c59f98b1adcc69a592049e8dc"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinWilsonIntegrabilityAndTightBounds.lean",
+      "sha256": "5a8ed2879fa9eb16144003dbec6c4be85d8da61690ccd87b828ba87d67d738dd"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinWilsonLocalPlaquetteCompression.lean",
+      "sha256": "2faa3d3c11f89937d297765d540f7152a990bb2470967b6639151701e907dfa6"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinWilsonLocalityAndCubicM0Bridge.lean",
+      "sha256": "e4acbdc01db6e1dc9c3631e41569acc2496234d685ef8787d23db83a6007b018"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinWilsonLogCutoffCubicM0Bridge.lean",
+      "sha256": "80f36ecadeb73c167cb87a0369eda89d218d566104c5c81b5bd38782a9da634d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinWilsonPlaquetteRemainder.lean",
+      "sha256": "fc2dbc4a4e3177bccba4030e71a79acb5447bd97edbd28f46c30c4f3cec1ddcc"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinWilsonRescaledCubicTreeBridge.lean",
+      "sha256": "c6777c7caaed2aac814822f742ef93aa9aeee33de020c07438cd50334f9c9419"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinWilsonSharpCutoffCompression.lean",
+      "sha256": "505cda6944336f2f8037b9b0418340617b7c0068695f11990ac06eb6ee0e9416"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BlockSpinWilsonVertexDerivatives.lean",
+      "sha256": "9b1d966231b56486d533a02ca6f03f917cdb930c33ee72841d14c4d44f104f8f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BrascampLiebTruncatedGaussianPoincareBridge.lean",
+      "sha256": "1568931b4caf207d1f3cb9acee0f05269f7f5a1200238b9e4b7d4a10480a1754"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BridgeBackwardGeneratorGap.lean",
+      "sha256": "84964b953eb1e399513f85916a56a82fddc9815afddd9d891765ce0554f55e79"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BridgeForwardInterface.lean",
+      "sha256": "3126f8668247c480002681b5ce8ac9b3dc358f1c1d35b55d112201884661644a"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BridgeForwardLipschitz.lean",
+      "sha256": "36c9fd2b04c276b793c3b447f141cfed3713a3e4c774385c3763cc200f99e85a"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BridgeForwardLipschitzThird.lean",
+      "sha256": "c806d27c2c86a1b45d04d8861926657bac7ae9ff07e06eecc953c78b54dbd322"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BridgeOneCentreEvenInvariance.lean",
+      "sha256": "0811749cf47b1c4d159d3cb8c85b5b899ce586dd33d374edbe8f28d2e0e9f279"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BridgeOneColorFactorization.lean",
+      "sha256": "e73eb9c77d17b5f50ca8c34aa789d8f89736fe39daddb8705b7a33266d1fa881"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BridgeOneFixedBoxTransfer.lean",
+      "sha256": "8aeaa77b05b87ab6e785bddefca8e94496d5ceb90b3bd8f802df9ba529b06cda"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BridgeOneMaxwellChain.lean",
+      "sha256": "ea59be970547cb10249b4bf5dbd48bf38b14344b3bb402919a3dfc3f7ba0b232"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BridgeOneSoftModes.lean",
+      "sha256": "df26501823e94aa3c4c20de22faa422b67c0dfa6cc70aecf04753e5450b56798"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BridgeTwoMarkedThermalToVacuum.lean",
+      "sha256": "675fab4c79342a456e7dcfa53f453e32927899e68db665655af512609dc56c52"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/BridgeTwoPeriodicFirstDifference.lean",
+      "sha256": "c4637487c0b0c8daefb43c289581b48a83fba46571e3d50a6cdbffad8aad5b96"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/CanonicalSU2WilsonMeasure.lean",
+      "sha256": "037e1132b88f47aeb093265a90394f3865d9bf4d6c3eae7ec63757264e2d32c3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/CanonicalSU2WilsonTrunkBridge.lean",
+      "sha256": "2b4afb2e846194feef4f538a22fc8cc652fde6c9ff870c2d2ed8235537750c50"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/CanonicalStrongCouplingMixing.lean",
+      "sha256": "39e4ff698bd614eb9eeacdc48f44962952b6d8446a895925f631d9cf2012f88c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/CanonicalTransferOperatorVacuum.lean",
+      "sha256": "73ad94e78ee19b7950acba723f0ab77c98c0bb522f753e3796c59c34d08cd3f0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/CanonicalTwoTimeWindow.lean",
+      "sha256": "2bfb2f3f9aab92e3b883e4e23c41956a23671065258b5bf0005a2451048ab5c3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/CoarseBlockHolleyStroockBridge.lean",
+      "sha256": "a4274856361ee8ecef622e0a2faea5239b5c8f76206363e159c3dd69893aaab7"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/CompactLaplaceMoments.lean",
+      "sha256": "61ffef3d900723f8845f3e4a70d00a7ca94bfd20fe47d0f789b9dbe3ab3f959e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/CompactUnitIntervalMomentLimit.lean",
+      "sha256": "e91b53d5041e63784062e5d9a7ddd215d4aabeb6b6eac5a4e2f79e83dcbb11a4"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/ComplexKPCauchyTailBridge.lean",
+      "sha256": "4bcae6a5914f927245a82c24f3bb64328953b2f7180e3b1a1cb995d0352c63b6"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/ComplexKPLogUniquenessAndUrsellBridge.lean",
+      "sha256": "d9324a0089d93b3e844d40fc9c8b863bfcb78e3dddff554fea41e7dcfcc7fb7a"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/ContinuousS3BesselCFBridge.lean",
+      "sha256": "f717ae4f5c49fa017aa6002905cd747f662720832fc59a9dd105290c38567138"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/ContinuousS3IntegralBridge.lean",
+      "sha256": "3ccae339f5057c7f41b4a2715c2a7be0e591d7a70d6e2715f2394bfd62d3b293"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/ContinuumBernsteinWidderSpectralBridge.lean",
+      "sha256": "d33cd074ef62234d7c6f61842c1b1ed50993ec6ed44f177414f5acb9b08c7a07"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/ContinuumOSHamiltonianAndSpectralGapBridge.lean",
+      "sha256": "9c722b5316191f6ff75f44c8d4c8a01e391b778f1d651ebeb3aa00dcb655ff35"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/ContinuumOSSubsequenceAndMassGapReconstruction.lean",
+      "sha256": "673d64b652e85d39dc1d82ff2bd3a7f6aa5378d361b3d3efc486528f6cddfc57"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/ContinuumRGAndKPBridge.lean",
+      "sha256": "48b46c738c5eeb2163f55a66f32d052862411c2e53e8031aeaecc4c5da2e0a3d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/ContinuumSchwingerLimitAndMassGapBridge.lean",
+      "sha256": "4ee36ca39eab1894bc225bf888d8c6ec8f43953dde1af13022b5beeeaef93656"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/ContinuumSchwingerSubsequenceBridge.lean",
+      "sha256": "ad634b4e75ea44f4ceabd3d3dcf155155d712fa2561bc68588f5bad911a50810"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/CubeSeedSharpAllSides.lean",
+      "sha256": "405a43995f75edcbb1ba343fe6d5863538c87574915271fa8514ae0d1b326aa1"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/DelayedSignedCompactGap.lean",
+      "sha256": "a1835dcf8f27457cc8a55b99458bc3e5e75291280667c98c21ae71728f6341ec"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/DobrushinUniformVolumePoincareBridge.lean",
+      "sha256": "f310959d53d7f6a849882393ba099342ee2987d70243eedc871c997b1ea2e5b1"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/DoublingDefectComparison.lean",
+      "sha256": "2520d112f15fac97f49cbf8449d1192db3a5a9a2ea4fec697b1c67b43e6bf10d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/FiniteMatrixTiltForm.lean",
+      "sha256": "ffb6f6c5f4c8feb12438c376b507acdbd37a80499b74de3345f4336724123143"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/FourDimBlockGaussianFluctuationBridge.lean",
+      "sha256": "419d4212c0f0670f7a02dd635dfbe478df26ccd64648734bad06514d49b82a61"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/FullSliceHeatBathComparator.lean",
+      "sha256": "c3e84c3dcd5efe5dc15db750e4373c67dc030bc48efe8be59a9a3c133833a7d9"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/GaugeCovariantBlockingMeasureBridge.lean",
+      "sha256": "b2d4d63f5cfc5c8d75ba9b1bb50b87c6ef989046858840248b567e99531cf9ba"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/GaussianAndS3FullPoincareBridge.lean",
+      "sha256": "d0ed07f161c601936a846b190b158dba88e1dca7d6e72ab514d48809950faafd"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/GroundedMassGapTop.lean",
+      "sha256": "cbdcb65f67d63111b5f7df5fc307b0442273ae4da0d1fb4e09a90b17242a7e7e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/KoteckyPreissPolymerConvergenceBridge.lean",
+      "sha256": "34ccdd61d532a4ff60bdc35f5958255000e5335374581229125dc37063790b6e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/LocalBlockTransferContractionBridge.lean",
+      "sha256": "20360f75fb07e83b0f927c287907259f2e9ea287123bcd8ba3822a7f38e9a5b8"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/OSContinuousSemigroupAndTightnessBridge.lean",
+      "sha256": "02606ae283b96bf865b7c82d6825f5c0893519422c380a753050c09b18768291"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/OSHilbertCompletionBridge.lean",
+      "sha256": "1052d3d5fab366e142eda98895ed797b4d67b0f67b4023b7754cfcce4c103e9c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/OSSpectralMeasureAndGeneratorBridge.lean",
+      "sha256": "62eb13fdd6905a588b49158dcaaeaa0db4a7f37498948f57b46306a498196009"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/OSSpectralMeasureBernsteinWidderBridge.lean",
+      "sha256": "45f0bd52bea1dc023bdc7396c86c1fe08973fb6aede700232c75357155a0cff6"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/OsterwalderSeilerReflectionPositivityBridge.lean",
+      "sha256": "5d01dcb634bc2f75c26f29d6f58f7cc5e16690aef4089f0ad19c0ebd5b1afa3f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/PeriodicTemporalGaugeHaar.lean",
+      "sha256": "3c73a2e704e3aef9069f68b9d6c6da658ecfe676e8f7e5040b94faf5c6471454"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/PhysicalBlockSpinRGBridge.lean",
+      "sha256": "1047025d3f6e0cbdfda25af466a110c7d80398dce20af7409ae09e278c960467"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/PhysicalSU2WilsonMeasure.lean",
+      "sha256": "0d119a1513343afb5cbff56035203c65d8be12de8fcbe6735c2d481520e77d4a"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/PhysicalSixStapleMarginalBridge.lean",
+      "sha256": "87175c95edb3ae8152e9a90dfec91039be3ff6f7b3d759610310f69e70891e1f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/PhysicalWilsonMeasureAndDeg6SOS.lean",
+      "sha256": "7e08a1198fc5237ce56af92686db9888f6bf363ac702675cc57f09d0822f35c3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/PhysicalWilsonTransferOperatorBridge.lean",
+      "sha256": "6953a1b7be14615ba6f8a29782b39390d33c0867b3431b445b565cad31381976"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/R2Assembly.lean",
+      "sha256": "e002f301443af76685598672d4bdfedaa89474028a14f9f8ac5035ea5a9da1f8"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/R2HardModeAssembly.lean",
+      "sha256": "5cc86de615e75d5527230ca9360bb0d343f9b35020b4b1f6b5271ea17494613c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/R2ZeroModeCoordinate.lean",
+      "sha256": "9a5077968f1ffd38f2af230c2f327400b30d19f292230af2d658dd14b55157e6"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/R2ZeroModeH2.lean",
+      "sha256": "2d82629e964af17cefe7ed4374819aba8070596e65915381750c0bfb8327d730"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/R2ZeroModeH2ChangeOfMeasureBridge.lean",
+      "sha256": "c269daa5356c3fd3e1a1250c7af7c4f9dae8c87e3677360cd5be8303c303f0d3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/R2ZeroModeH2CoarseTransitionBridge.lean",
+      "sha256": "5a8962bbef4d61fa61262227932446beebe7b60f0dd331d0fcd6ed10fd74bbe8"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/R2ZeroModeH2CompressedOperatorBridge.lean",
+      "sha256": "f4bb4b8b9b02b9cf995073c54421f807f76abb5e4a1906e7a73a74c524ac6a7f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/R2ZeroModeH2OddKineticResamplingBridge.lean",
+      "sha256": "08a19f193dee927fecee498385bb6be82523c4353a20f13cff41c53c6d22b71a"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/R2ZeroModeH2OddWitnessVarianceBridge.lean",
+      "sha256": "1be0bfa6935ab95179c8f9ce93248686003a397cde49eb3a2779c7e3732153c2"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/R2ZeroModeH2OrientRayleighBridge.lean",
+      "sha256": "8aa19f50fbcc011c573dea08616c8bde81dd01c32ed779dd4908351d0fa06a5d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/R2ZeroModeH2RawKineticDefectLBBridge.lean",
+      "sha256": "3cecbddd5ca68b5e6b4202cad71c1ea68fcfaec9960311ed40bcbf197f8b67f5"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/R2ZeroModeH2ToronNonDominationBridge.lean",
+      "sha256": "7293795f07a1b878c582d0979521b3aa29450aef4206e345b91f73b820719344"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/R2ZeroModeH2TransverseBandBridge.lean",
+      "sha256": "ef692621db177b39c5ffea4797acf407b2b3905f23a7fb9f31d013e2436409b1"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/R2ZeroModeSplitDischarge.lean",
+      "sha256": "59c2115a6fac85fd1a902ab91b7da85688c6cd1fb3525c6ae9ff7c2e9448e500"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/ResamplingTransferComparator.lean",
+      "sha256": "3e478cd4729a897dae88ab31919f8467e255c804e9f1eb84831d39c6baecf93f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/S3PoincareTensorizationBridge.lean",
+      "sha256": "87750530c3b2ea89ad852fe2cdfaea958c12c05aa50f9d66620957d8b8fbc3f2"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU24DBlockNonGaussianRemainderBridge.lean",
+      "sha256": "2f57c644a33f20d739a7ba16530d9fc00431177d6636dc43c4fa8660187c779e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU24DBlockOneLoopRGFlowDerivation.lean",
+      "sha256": "f4c7e70cf0b2a472f94a5b45f300fd1f47a367a8a317a60550b7c70581a267e8"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU24DBlockOttoReznikoffGapBridge.lean",
+      "sha256": "f808d069a1583a9a47a1e3af3dc5e2acc32ffb1b821a329ee570c998ad5457dc"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU24DHypercubeCoercivityAndCubicCancellationRGBridge.lean",
+      "sha256": "a23af677eb12d5c8e3e21f109849c88f930784be13b19c7b1cdbf689f8f9fc0e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU24DTorusReflectionPositivityAndLargeField.lean",
+      "sha256": "a8fc07205c27608212b500c1a96f44c1d182e44f0d1ae6dbc3fdc043b89855cc"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ActualKilledLambdaAndCenteredCollarBridge.lean",
+      "sha256": "4f0475e5e1aa1ad9347e3d0a3665ace975b869d3ad556b75e5553affb564c459"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2AllBetaSmearedAndStrongCouplingMasterBridge.lean",
+      "sha256": "582a3fd5a68879b8328795bb91607fc7fed187a4053bf79c30332b262dcfcc32"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2AllOrderCharacterDecayBridge.lean",
+      "sha256": "a22f990f27e070a636fa37750b309fa75937207c3712ad6b400154622a6a608c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2AnisotropicGershgorinCoarseBlockScreeningBridge.lean",
+      "sha256": "7aadf62163cc616af5dbad07401dbdbebbb35f4048c7c2b27dd01cf4b67a8791"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2AsymptoticFreedomMassScalingBridge.lean",
+      "sha256": "0ee3e70160b966121c4a056d24e8818ce9f6d88295cfba4caaffeb6238a0e4ef"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2AxialBlockingFiberConvolutionBridge.lean",
+      "sha256": "26b0b54fe71e102340190e4e8a15862d7ff8ef8bb2ccc39bab7d8fc600539cca"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2BareMarkedCylinderComparison.lean",
+      "sha256": "53c40d7e2b9c5b1d08802a4672d352f896d6fc2d73d3048f99ee4dc2c4dbc240"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2BipartiteDecimationTwoScaleMixingBridge.lean",
+      "sha256": "536d2c6bd760dc93300a9af4095418d0070512a8bfa9942511cb365b3ea42a59"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2BlockAvgPositiveLagAndBernsteinBridge.lean",
+      "sha256": "cdc96668313eef7de3ddc033de8a93354290497c8c7f5fd6d2e24bb57fd096f3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2BlockedChessboardDyadicLinkBridge.lean",
+      "sha256": "9f76d94694155b86d0248fec9a2ad0c357712b590d8100ee461fa7c237bb92ff"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2BulkInteriorCovarianceScreening.lean",
+      "sha256": "1e67e448390e5855c40792244a7e5b973d61b2135138428ee7e81d2793371a71"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2CanonicalEvenTorusPlaquetteTail.lean",
+      "sha256": "a42bb12b9da1327ce38533c66f45cf864ab9d624f60e1c8ed91bfe6e40a84e08"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2CanonicalHaarWeylUnificationBridge.lean",
+      "sha256": "153a4d649845b871e92b7ed502547124587f3ab260eba4b0db13e5a9b7a88765"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2CasimirScalingAndNalityParityBridge.lean",
+      "sha256": "7527b2980b194f4fa51e054b04b971e00f3498985abd1013c76bcf29ef47ada1"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2CellFiltrationRefinementAuditBridge.lean",
+      "sha256": "0fc2cdd1bddf323cbfb169e35e23f364781690232b57168a58d428b0de10b754"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2CenteredPlaquetteHankel.lean",
+      "sha256": "7f3139fef79751955504298917fa858092aeaa974723a1708218ecfb2d7af69e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ChartConvexPinnedPoincareAndAnchorGapBridge.lean",
+      "sha256": "96bdd741959216ec2271b42117744084829f13a896b389470e4decb5d3332a02"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2CoarseBlockUnconditionalPoincareBridge.lean",
+      "sha256": "84f6dc800273854df5b81c0f1b8cf461a27b109cf7bbc10c7d55edf739cfb017"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2CoarseRicciPathCouplingSpectralGapBridge.lean",
+      "sha256": "96e4ab152178de7fcd00538b4633d5ce02741cb00491771e2ab3bf341d134c31"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ContinuousS3BesselPutinarHawkinsSimonBridge.lean",
+      "sha256": "b619752c0bdf9726befe39252003a43d26e8f41e5a8bd1b46f85d8b7ef9d70cd"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ContinuousS3LowZ4AndZ3HawkinsSimonBridge.lean",
+      "sha256": "ba3196c05d3da8d49aac5294e844603535a77697a0f3bd4ab5d904a2b30d3c5c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ContinuousS3SusceptibilityAndStiffnessBridge.lean",
+      "sha256": "fa0ef4efccf776380799f9fdbec42e99d2305763f6243447d422eebe027cc79c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ContinuumCrosswordBridge.lean",
+      "sha256": "28e9eb3f4f1575c749d25fa71347243b67a0c46cf5c1a2907fa4b4afb9a12e86"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ContinuumFullBernsteinOSBridge.lean",
+      "sha256": "0e1c4a2194b2f17b16dd1d67071ff00ba5e1d0b2ec96a164c73f0e8e8f014240"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ContinuumSubsequenceOSLimitBridge.lean",
+      "sha256": "dfde7b62a92cfa9155583e42f6f949b6478f83a13fcb4bb1d9aea0fb7909e38e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ContinuumTrajectoryAndLowerBoundBridge.lean",
+      "sha256": "6a3e65cc1cfb0a2d01836f2f84e0eb04b6c7ad2ba395a7baff8775b88e28b8e8"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2CornellPotentialBachasConcavityAndSommerScaleBridge.lean",
+      "sha256": "3d9d0d9d658ad0c4f7bb9752ebc0c152453d13dd4a3f9082feef851e307885d3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2CoupledLinkOttoReznikoffTensorBridge.lean",
+      "sha256": "ef925b8e464bee61c5cc710b7c8ac0bee30e4370b90d55d04b490e79bbd54aa3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2CreutzRatioAreaVsPerimeterConfinementBridge.lean",
+      "sha256": "f4be69ddc4f64a434c4a898e62f7abc8dfb2c76554c43add045172549c4cd91d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2DiamondNativeCoverBridge.lean",
+      "sha256": "88a930a83a0bea513b1b4d8785e36e0ff77771f389bedff70f57f9a0c19de154"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2DiamondPeriodicBoxCollar.lean",
+      "sha256": "704ecfaeef9fdf26e88dcd9037b440e494e844eb30560856922000565ceb5988"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2DiamondPeriodicBoxResampling.lean",
+      "sha256": "92f2549e0cce1f7731c3c4374c43f15cbbffdd926adc79d1156331807e693346"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2DiamondPeriodicBoxSpecification.lean",
+      "sha256": "27e5e51e5c05e45a6855277cb3b51134e0c6d207e7210cf67497d7ebac93e367"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2DiamondPeriodicLocalCorrelationLimit.lean",
+      "sha256": "5242f808fb0be03928c722008f0dd96e3844bf6f04a9f13c788d7debcd05cd50"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2DiamondPeriodicLocalEnergyTail.lean",
+      "sha256": "bbd7bdcb8e30171983f5d79ae9186a2f0d96e8f80494b52f75dc5f7d8e105acb"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2DiamondPeriodicPlaquetteIncidence.lean",
+      "sha256": "0742c25a5116be6cdd1d4de7938a581e225aa7c5b3e12641eba6ad88339c1836"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2DiamondTorusDiagonalReflectionPositivityBridge.lean",
+      "sha256": "2e3e2bb727244a8d19af7a14b44d2968de8ce88635c5bd8ae5927e17fbdda78a"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2DiamondWilsonEnergyDensityTail.lean",
+      "sha256": "71078c6df8a9a08f77f7eaaa871127686df1fc32f67cb584ce0da87aa3941720"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2DoobEvenPowerCoercivity.lean",
+      "sha256": "bcc8579f3e8bfa2e71b533d3628fc416e86d30aab2d28c758eb76aa2b9fdcbd3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2DoobMultiStepLyapunovKilledBridge.lean",
+      "sha256": "bb383531dfee7d1b8135a7c6abe0d7d2f6638a01e8f914e1f90cf14d1eb1539f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ElectricFluxSeamBridge.lean",
+      "sha256": "a8de8ebac83179a4dffa1e7aa475d27ce3f1c17eb3be4c85c68e838117015616"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2Exact2DLinkToPlaquetteBridge.lean",
+      "sha256": "4b8b8e7bf267e0178c7bbb9f02cc66776cf8444040b5715de03eb49cfe412f64"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2Exact2DPoincareAndAnisotropicGapClosure.lean",
+      "sha256": "0e0a3d099d1ae24742898f1ec3bdec37e1be366d947fd6589989440d4d450f7f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ExactHaarBlockPeierlsCancellationBridge.lean",
+      "sha256": "f8311461e37c5fffa0247b6fb6e70caca2dc987349df3e851f3b1fa0272fe791"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ExitAssistedPoincareAndSlabHGRBridge.lean",
+      "sha256": "9da2be76a82c994552fd134e4dab39211f26212ea94cc022cf35edcd30e76dd0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2FiberEnergyToDoobSaturationBridge.lean",
+      "sha256": "7cad221f5e0f841dd9ecd9c420a76babcd61cd87d262ef7ff23f9329d1f21f57"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2FiberGaugeFixedPoincareBridge.lean",
+      "sha256": "906b65e7221fea294a1c1befcedf9e41afe6fd50688f98313bf352d736e068f5"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2FiberProjectionHeatBathBridge.lean",
+      "sha256": "83c4ae2ea721f665e422769cfec04b596cb1c3eabb347f72d1c4c83092fd26c2"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2FirstScaleIncrementCoercivityBridge.lean",
+      "sha256": "6e1f76c7d3b1144a13c96a038c00562bca5ef8340826ad14934dc75686ef878b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2FixedPhysicalBadBlockBudgetBridge.lean",
+      "sha256": "ac4d3fc41e9a2ba7094005b4c172ec3106afcb659285bd7272f2dfd4dd0201cc"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2FixedSlicePressureAndExcitedTraceBridge.lean",
+      "sha256": "c421d745b8e2cd480978bdf3208f13d74c1a9bc8336c9274a5ace9e2ff08abb1"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2FluctuationDobrushinImprovementBridge.lean",
+      "sha256": "26daa83b3e2c72dfbc170c78939a22b1b79f9f4ed57d91e32fe035e2984a7e92"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ForwardTiltedLipPoincareAdapter.lean",
+      "sha256": "09980aefe7a99bbb2cd358e048529a48fca8bab50a86947a59c1ec79c5f339fa"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2FourLinkBCHCurvatureBridge.lean",
+      "sha256": "974a8179c19777a95118ad7d7a0e4a8a1bb1c463e11f3e582dcc97e75a326919"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2FourLinkBCHHessianPerturbationBridge.lean",
+      "sha256": "d073f0529a60cfe82155e79b705743f2ac1a0157328ccd92ac3295bb9a48430c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2Full3DTiltedS3LinearSpectralGap.lean",
+      "sha256": "4e97cd8bb763f56c287ba6e855c42ff662cafc75a8d07df3f20362e9de6d98e0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2FullManifoldSingleLinkPoincareAndTensorBridge.lean",
+      "sha256": "42c13f08c0bd8c804b5de47b54e342b99b648445fb7bbc9a169d2932fdadb8e3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2GaugeCovariantBlockingRG.lean",
+      "sha256": "649e10802939bd417f5e2e0ec7397b0ab77b1b543a44af8264f7ff375c2e1282"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2GaugeCovariantRGBlocking.lean",
+      "sha256": "22e7f4f19a4b47386a2aff9b3d8d40f055a6755cecaabc9fcfbf2e3b4101a546"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2GaugeFixedFreeEnergyAndChessboardBridge.lean",
+      "sha256": "d5fe34e6df1949fcd42aa3c15e2a0f74b0831e5c1b1afd7e35467c9479b82895"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2GaugeInvariantBlockFaddeevPopovPeierlsBridge.lean",
+      "sha256": "670459bb3dde4a448eeefa17c9983d5c47e0a57f3734b9d8cf2e78720b51e9a4"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2GaugeOrbitReductionAndAxialPoincareBridge.lean",
+      "sha256": "e3f9b730add67313984d14f408693df9a699ca4c654e4b14a7421f82fbc07c13"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2GeneralLBlockAxialCoercivityBridge.lean",
+      "sha256": "92d015e440e5cea6b8ff184143ca7fd9f41b6445df1dc7126fb1f9cb6579d27a"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2GlobalGoodGapPlaneFactorizationBridge.lean",
+      "sha256": "7e7c3e4f597cbacd09f3148f91f4ac1f13c883eb66df44b0535341cd72a56d0a"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2GlobalGoodSuperpolyKilledObstructionBridge.lean",
+      "sha256": "88f62c9fefaec115d89c8209057d1c41949384dea28e3097a5e9c0689b62b494"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2GlobalInvBetaSingleLinkPoincareBridge.lean",
+      "sha256": "e16557728f0c67422aa4964458f55b9544b9ba3953fef82f9c63b556f77c85cc"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2GoodBadEventBulkScreeningBridge.lean",
+      "sha256": "2d59bebce4b2b16f36d85d39bf5a63b4229dc700657680dd3f7391f8de5a94b4"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2GroundStateLocalRatioBridge.lean",
+      "sha256": "2b0be884563884195f498a40d471daaa492d8583c9812f26c872801389c9a5ba"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2HaarOrthogonalDisk.lean",
+      "sha256": "bc308fe050b6948167c94a6dcd76408765213326659c750812c0ca6a49075050"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2HaarSemicirclePushforward.lean",
+      "sha256": "1439ea40043a0e99dba684fda93066db8eed9bd92c108f613e88127c1e5670ba"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2HaarWeylPushforwardBridge.lean",
+      "sha256": "aff13314d8d600dec05faea0282642d06711c078c24c59617f37f6e134ea1064"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2HawkinsSimonPutinarSOSContractionBridge.lean",
+      "sha256": "4c3f641e29e6c6b13f659744818e0f184d6a0056413c7d97ba760589b992be4d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2HighIncomingPlaquetteEndpoint.lean",
+      "sha256": "473d7c80ce2943ae10e3161d0a46b66129a41d275635672be513e22377b9608f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2Hypercube4DAxialCoercivityBridge.lean",
+      "sha256": "e1039495f950de41ad726a2f3ade06da27d76f2b4bdd14d2ce1df9f5310c76ae"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2InfVolCenterSymmetrySuperselectionAndPolyakovGapBridge.lean",
+      "sha256": "3abc546b2fc67ddec867070f2f925521eee974ab82d7737abfc812c052138c53"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2InfVolOSSpectralGapAsymptoticsAndResolventBridge.lean",
+      "sha256": "7f709d8b230cfe5ffa08694e599a9e6526a09e336a3768df915bc94479d2bb6f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2InfVolStaticQuarkPotentialConfinementBridge.lean",
+      "sha256": "0a714dbcc686c6a62123ed1c290e2b17034e56fad38d2716324748ac23e9aecc"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2InfiniteVolumeLimitAndExpDecayBridge.lean",
+      "sha256": "91edbb5ed5adb483383c9dc3760232a44ec36689f1d18abc2345365bd62fc0ec"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2InfiniteVolumeOSHamiltonianGapBridge.lean",
+      "sha256": "81be0077b324248697ac3585106e368765eeaf85c70e72ca15a11ce8b5f39183"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2JointPlaquetteHubFlow.lean",
+      "sha256": "df846d4492e0fc14273ef8bfc50eac3503a26aaa30a8d5ce21722da8e42d8266"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2JointRefLocalVariance.lean",
+      "sha256": "e7d3d1b94fbfc4d1f0b12fd215c9c0760cb454f0a9d26ae3b90c15a545ecae91"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2JointRefTransverseBandBridge.lean",
+      "sha256": "a964d2af62a828d5660e4f0bc401717258da2331809b8a5e8b6b71fd1c50a9d5"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2KilledSurvivalToVariationalBridge.lean",
+      "sha256": "5c34e3f9390266710926fc0275f2c0428c8b8ff9e6f8ba78bc149d4945f17532"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2LQGNonAbelianCommutatorAndSubdivisionBridge.lean",
+      "sha256": "279b13506766883ea4fd7c6b4c23a23db39c28a87606a67919531411b82667a5"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2LocalAdditiveBlockAbsorptionBridge.lean",
+      "sha256": "925f90dd8c97b9d40b4cb85cc013ff5ffb9a6be7e4d7a8d6141aea5e726653b7"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2LocalPlaquetteEndpointFlow.lean",
+      "sha256": "0f07c63182aedf1a1cbd4762087a8281c9d4a04a2dd9dbcf887c6e2c1837e972"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2LocalPlaquetteUVLocalizationBridge.lean",
+      "sha256": "4fd04b3591e959f3dc98d7fdef91a0b4fea906130ae35cbcb27d67779dab0c7a"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2LocalThreeSliceFiberComparisonBridge.lean",
+      "sha256": "578a834eb5938a23a1c70f43ec95168904f4bbe0b49946f9491b4bab12742d43"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2LocalWilsonMetropolisCoercivityBridge.lean",
+      "sha256": "d65b0fb39635e28c87028b619f7526533cfd78527141a128794aa457de1d46c5"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2LowEnergyBadExteriorNonconcentrationBridge.lean",
+      "sha256": "eae425aef605ac413b8afecc3605d903995882f588b72053771e87054dfd9dc3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2LowEnergyMultiscaleCoercivityBridge.lean",
+      "sha256": "802da4135509ce0e674e49adf9d5cc89c92659fe7227345190c3009be31d8d7b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2LowIncomingPlaquetteRows.lean",
+      "sha256": "7c34d19f270011bd9508ca6862eab29f109b9ff17eec4787cc5c14758f2ac977"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2MarkedSliceMulPeriodicTraceBridge.lean",
+      "sha256": "a0188c3bb6e5c3d6373361323534bd7aab28851456787201e240fd212ff9885e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2MartinelliBlockDynamicsPoincareBridge.lean",
+      "sha256": "a0b49d9bd3603e9b8f6a03b152f494296178c9b1a3b16e344211f52eddb3c273"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2MaximalTreeAndExact2DWilsonBridge.lean",
+      "sha256": "80e7792437eafeb676bc3ea64c41a9360a0390ca586cf0ccb2b0e9dff952018e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2MeasurableHolleyStroockAndSpectralGapMixingBridge.lean",
+      "sha256": "bc75071f7ec3f960d4e25ab5beee9aa0af6ec52c1bc30320ce5fa49fe1a2c24f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2MeasurableOttoReznikoffHeatBathPoincareBridge.lean",
+      "sha256": "8407f5db51dfc653029f3ffa90e86d6dba0037f6e78234a450eb88d1dc6977b1"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2MultiBlockChessboardLargeFieldPolymerBridge.lean",
+      "sha256": "29da34229ceeeabacf487a963612bd7be7daab98ae0c5dc0f29588db6e0ec685"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2MultiPlaquetteConnectedCorrelationDecayBridge.lean",
+      "sha256": "cef1748eee01912ccf87559dc2038855ad0bb4bef2a121ba504a35b80e832c42"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2MultiPlaquetteHaarPolymerBridge.lean",
+      "sha256": "f9a861cacd5d17d851bbbc1ca00b24c34ac5404cf54289084516da72a291fe51"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2MultiShellNestedDLRScreeningBridge.lean",
+      "sha256": "fa0be1449642f99858254af7082322833c10c23b79dbba096af748122f50d102"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2MultiSliceFiberTemporalGainBridge.lean",
+      "sha256": "4f66a772b96c16ac50e0b429b568fcc9a84a6ef7f5cf60b20bbfe672035e785b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2MultiscaleBlockUniformGapBridge.lean",
+      "sha256": "4ebbc2ccf66e6d711cfd212a52c549f896ef0161f59092dbcb23833c810e4637"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2MultiscaleEigenDyadicCompressionBridge.lean",
+      "sha256": "dd9fe4682477362118552765681aa0d2c719609714875b392a847effeb3cc2d5"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2MultiscaleSpectralAssemblyBridge.lean",
+      "sha256": "f224713407ce90d59b03dda3a7c06a59865ba57fba934f433492963e924cf58a"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2NativePeriodicTranslatedEnergyTail.lean",
+      "sha256": "fa494f99edd02a599b226f88e74fe274e7fae48a74ccc9cb45783fe4be12705a"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2NoStapleCancellationBridge.lean",
+      "sha256": "825c77e70ae00343da90ba584450c22be3f56a4b2891305568f3554a7c221d34"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2NonAbelianHigherValencePolymerBridge.lean",
+      "sha256": "ffc316360b9c4f32939ecc7ef10fe428aae6a4aeaa79be6aff1b928c9a6cb609"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2NonlinearBlockCoercivityBridge.lean",
+      "sha256": "0b9d5b576f267b7527514609ddf9c4a91b3a4545c99f7447dad12193be7b1fac"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2OrderedPathDisintegration.lean",
+      "sha256": "9af54af37b2fe0baa7d62d56e854b86e2614fa7f708b7c8244f48ccfaf5577eb"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2OttoReznikoffConcreteGibbsBridge.lean",
+      "sha256": "87018b4d880cca6d9de8704c4645f4ae8a4861c29c1e06cb20cbd50cd61ae3fc"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicAllLinksHaarBridge.lean",
+      "sha256": "1c95b9beeb1d90158119a73f07551fae88069038d1833b19a49a291e5d2b10d5"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicBarePlaquetteTransition.lean",
+      "sha256": "7778f41ef1ff4b9b186dbd4add21ba1305e5a2b08c3c45b90c3667621aecff17"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicBoxSurfaceCount.lean",
+      "sha256": "2d556e479c3b7c8728100ae0da09a5e9336b658301c057ca4a2ba165e6951dc2"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicCylinderClusterLiftBridge.lean",
+      "sha256": "b6c0caaa66b18c5a51f3bf93d092227b1b2d55352a563d5086a1644090d5a8e4"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicGlueballCanonicalMoments.lean",
+      "sha256": "53d04c75291aeece2fdcaf161d1d6438c43fc17606cb6f9f3c02863e2e5dcdb3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicGlueballVacuumWindow.lean",
+      "sha256": "472be4e29632efa0eaeab264c8470b49ef05f19a52a9bd769a232f9de8ac6993"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicGlueballVisibleWeight.lean",
+      "sha256": "11b31ced411a8130e00422570ab1a8a6da1fe97b6a432a140221a0206b71eb0c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicIntegerBoxComparison.lean",
+      "sha256": "d31d07ad1c1563f65a7058e86381ae8b4d70008c74285f84c98319bf295debb0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicIntegerBoxGeometry.lean",
+      "sha256": "7a8c44bdc1e3a909e3f3b82376a08ed44d5c5cee14ffa5f2e8d36e3c519674f0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicKPInstantiationBridge.lean",
+      "sha256": "8c20bb0e041fc109ae3466ade689822f11be99eb36743d0ca84e3d157dc0f541"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicKPWideWindowBridge.lean",
+      "sha256": "c0b8a324131a40baa9014b942722285af17083f1b74c26071bb38a2695e5ad7c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicPartitionPurityBridge.lean",
+      "sha256": "099f340554ca6183bc20699974c2649b0c4b1a875db269bc731792db071a7244"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicPlaquetteAveraging.lean",
+      "sha256": "12b8a35cd4116ce938f0e0b35b31cf008982092e9142a6bbe259bf753d43cce3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicPlaquetteConcentration.lean",
+      "sha256": "7e9b6e314dd8aca9a1cfb0e4226fdd0d51982bd1b8d0c9606b232d2dca2a7f01"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicPolymerPartitionBridge.lean",
+      "sha256": "ebdcd5f17d0ffc9e174954d6bdd23eb14e59f1d8c34c01fe8b59f71eabdbc20a"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicPressureErrorBridge.lean",
+      "sha256": "9d48f7965d51c7913e12bfac140e9ecccc07909074d9aea3939b61126e699ca6"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicReverseClusterLiftBridge.lean",
+      "sha256": "f86a3bdca2388c3ee8086319bb9cb755433c75a9e4de46e6ff04259432020968"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicShiftDissipation.lean",
+      "sha256": "65db51054b5c327154ebae95eb323efb27d443541dd0bb174ac35ac2bf78e9a3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicTemporalGaugeHaarPushforwardBridge.lean",
+      "sha256": "570ae9a310f00870a23b3be5ec197beca306f9bc4cea8a7b808374a0cfc3fc49"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicTemporalWindingClusterTraceBridge.lean",
+      "sha256": "bed56d8620d7e377e4bc930b5b6e3af05ac74b4488cf807903b587f5eb956aba"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicTorus4DConstructionBridge.lean",
+      "sha256": "d305be020380c894625a2a09f1179849fb54021263399ad4aecaaea3ec580c3d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicTorus4DFreeEnergyAndConditionalGapBridge.lean",
+      "sha256": "11d06c4be2222f8c492463841031174b4ffa4f5c9db074cdaa581cba9503cc8d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicTorus4DReflectionPositivityBridge.lean",
+      "sha256": "5172e14535c4c33e112319cb1d0d22fa333c6be4846c67cfc2106f44bedabea9"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PeriodicUrsellFamilyLiftBridge.lean",
+      "sha256": "b7ae6345850cae2ef783a451b12e47047102fc4a96bbf9d786cccffe722e3c25"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PhysicalChessboardMatchingBridge.lean",
+      "sha256": "42ac516c579083a54e35527004ce97151583c06c67927525fbcbd87e8b170f0d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PhysicalStrongCouplingGapBridge.lean",
+      "sha256": "a47b1b053311f8fb990eef097e2f6d8eb3e1233b20854915f7598c8e118970e3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PhysicalTransferEigenbasisBridge.lean",
+      "sha256": "bfae95d93d92045f0320b60df1a5cc8f25b64a901cac6117fcd3f76c28b58ef6"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PhysicalTransferOperator.lean",
+      "sha256": "02181ed8c7d8fd33dc3bed9d707161d252ec600913a4d346899f3140eb27a246"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PhysicalTransferOperatorTraceBridge.lean",
+      "sha256": "4da270d0c4b7fc3a7b12dc0cac225a4ad311f42474c8ebe0dc3fb507846538b3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PhysicalWeakStapleBoundBridge.lean",
+      "sha256": "ae41b80903ba775e9516653ffd3374c9b5a2f1097a306f1e4b653f87e7d0d44b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PhysicalWilsonGaugeOrbit.lean",
+      "sha256": "15ee475af0a0489de796194a283f01b91965bcde5939ea40e4ab692694c7cd72"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PhysicalWilsonMeasure.lean",
+      "sha256": "616b749dadfe0514e22fa70c09d05faeab61a322b538903cd578d949423fbabb"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PinnedSliceHGRRelayBridge.lean",
+      "sha256": "baabcea47a1b3250d4d3db2900d525fa2f9d11993f7084652cdf721b32d1259f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PinnedSpatialLowerComparatorBridge.lean",
+      "sha256": "03c92790b6671ccabb13ca952007f909f7e0d1e151f05ec64cbaefa85c5f58ed"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2PolarPatchDefectDensity.lean",
+      "sha256": "d0938d800f1439c3d35cb30ca89b6030710ba481fa03bb55799b61ec5c6dfd34"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ProductHaarSixStapleAndOSGapBridge.lean",
+      "sha256": "eddd11a8de0d2aefc8b3d485a7badab506a2b96c1d27acceff52845f0a06a725"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ProductHaarThermodynamicAndLoopEqBridge.lean",
+      "sha256": "84d530d692dbad0fe78e0d21515b01a11ecafacaed9888ab8122e80e1899416c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ProductHaarTransferAndGaugeFixBridge.lean",
+      "sha256": "95483d78d0b991b87122631801ed80da35c7f59c9642d1ff4cd94ecad7c81f36"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ProductHaarWilsonAreaLawBridge.lean",
+      "sha256": "d9cea7b48fc8942eee20f114d3946017c3cb56a578744888083112e1250a293b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ProductHaarWilsonMeasure.lean",
+      "sha256": "1202896f12097e21ae7ce4a4ef0df92a2ce4b526853f7934a24fea15278913c3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ProductPoincareAndWilsonBridge.lean",
+      "sha256": "14e1ec2242a11561db07b620948e3a7b988c72b50146d41edeb9739121d479fa"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ProjectedWilsonMoves.lean",
+      "sha256": "afc233f9ca1edcea9cbebbc148f48651abc6219e24ff6f2c458313752b99edaf"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2RS7FixedPhysicalCubeDobrushinBridge.lean",
+      "sha256": "c7ba2dbf2c84455889d501c99113839c1f4b49d51e4f9a228a2b7e89f5f0b089"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2S3ExactPoincareSpectralGap.lean",
+      "sha256": "9956adb770c1f6592bf4fbb7146025a6263719b2962fa2db7df718c412a845a9"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2SideThreePlaquetteHaarMoments.lean",
+      "sha256": "791ba16ac3b8bd3234cea1a92548ca72bce31f7ce1bcbaf6ed9ab1dc39d8b2b4"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2SideThreePlaquetteProjectionGram.lean",
+      "sha256": "4f885695ad7bb6daa841b85c145d12fe9234f2bcc1687db59f04055454f1b7e6"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2SixStapleVolumeUniformBridge.lean",
+      "sha256": "ef5ca2f1ef003a728e502216d1cd998b93834797a5d8c9c497d334885c6d36db"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2SixStapleWilsonMarginal.lean",
+      "sha256": "930fc6589d0ac4e66e4a4df9cc26a4800ed0f9714fd1f602a58b8b8e59080244"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2SlabConfined4DBlockingBridge.lean",
+      "sha256": "7dd8113f100bad752c34d67a3e9d629e8a538a76ef788260141d9a78655f8819"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2SlabLocalDensityRatio.lean",
+      "sha256": "4cbec48a9d922ea9d0d68ec21bc93bac4c9dac9683bbb5308f2f776290f4c03f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2SlicePolynomialFeatureDensity.lean",
+      "sha256": "39686612410b864e06e9b3958f8773cbbbcefccb5e1f25aae19958ece1ba3ac6"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2SmallFieldGaussianRGStepBridge.lean",
+      "sha256": "5a85db95d43fa67b46686eaa836fe66765076cfa8df6cb067e25a26010603d2a"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2SmallFieldHaarVolumeBridge.lean",
+      "sha256": "0df2c9967b1797b1421a285dcbbf480d2d2a28cc15b1648759c5be54c9068474"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2SmallFieldQuadraticCoercivityBridge.lean",
+      "sha256": "9f06ac7a64ac4b8d6a04470d7660e2ec8f5f545d00a401b767609e6f55608e2b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2SpatialGibbsJointReferenceBridge.lean",
+      "sha256": "1693ecd9a2fa7af7d191a1be2993785084f6df0127ac3f6c821e1ad909dbfdcb"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2SpatialTorusPlaquetteHaarMoments.lean",
+      "sha256": "251fe7a7a770b8208c65402bdb4b72a1cfcff3cbce4e3fa786f7b505ef83e4f8"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2SpinCharacter.lean",
+      "sha256": "de865032c8a389d51247ef19a381698e9d875b67d9fd7fbba079d32ad171b7f9"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2SpinRepresentation.lean",
+      "sha256": "635c326ce5f480706bd75300d994f94ffbc5d4505d510275914cf68728eb39f1"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2StraightLinkFiberDirichletBridge.lean",
+      "sha256": "fbd3c2a197005df417f0f950fbbaf6f18a52e11cc0815de040f00bd3f09db296"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2StraightLinkFiberDisintegrationBridge.lean",
+      "sha256": "bacc99e4df14ff0324be31b7e5f7650adc915b0c0c2cbc31cf4ce2922b509dae"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2StrongCouplingFullOSPackage.lean",
+      "sha256": "d0f270603ac9150d5d31d753c6622cf57edc8bb9222d885188c8c81fb0d87894"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2StrongCouplingKPBridge.lean",
+      "sha256": "e1632cf52b55019d1a9a436530d65c226ea3c1cce3b3c78dd398bb1576209bd0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2StrongCouplingTerminalTransferGapBridge.lean",
+      "sha256": "f80de5da15f5f7fa941ac52292b74e8a728ab772b883a48c84548fffee84940c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2TemporalGaugeDobrushinMassGapWindowBridge.lean",
+      "sha256": "ed4c2cb884c0d5b1fad009ee48e94ab77dc1f5a5d3350e3458c233ab681bfee4"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ThreeSliceBadExteriorVarianceBridge.lean",
+      "sha256": "4467705dac2c97020a76ca0fa049fa6df68dbcac61110d54219d47a4e2431b37"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ThreeSlicePathShiftKilledBridge.lean",
+      "sha256": "9f400f2f053458a1eaefce4bc3d335702a779a04c9040196df3485b4f0d99752"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ThreeSlicePinnedDisintegrationBridge.lean",
+      "sha256": "e3adf6fc31a186d0f0f4685ad636589ceb8baca05c937af61038e154f3364661"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ThreeSliceSingleLinkTiltBridge.lean",
+      "sha256": "f8289a9eb3d4662145f0b7960e43e3f8b40cbb151cff26917c27f56005196ff5"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ThreeSliceSoftCutoffIMSBridge.lean",
+      "sha256": "d6e4a78cd3682e0cdcfe4ecc383161625c722e53b6cd07c4add86d98c1c1a3d9"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ThreeSliceTemporalComparatorBridge.lean",
+      "sha256": "6810b2cac5686543198b3d74398683621d1c51eac9338d93e35629eec3ddedde"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ThreeSliceTwoShiftVarianceBridge.lean",
+      "sha256": "6fd92c9ce8b3afaab3e420a3eff1fe2e640fb8c98b354f90e5f911d6273173a0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ThreeSliceWeightedIMSGradientBridge.lean",
+      "sha256": "1cd3cbd3a5c9e51aa3603058057eae42b8169f616ed1ff501531871fc0b1916f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2TiltedS3AllCouplingSpectralGap.lean",
+      "sha256": "75110ce8fe75323b12d7468d7ff7d44a70cf4d78fb9ff54fc9db7e3e74508764"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2TiltedS3CovarianceMatrixBridge.lean",
+      "sha256": "5df423ae37bb9bd252de6964e69f44db115d60a6a959176a7cfc0db0d89e0e0f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ToronCapTwoTime.lean",
+      "sha256": "68386f85644c5e76153486654ebc9a413e652236e686b68df21160089a13e449"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2ToronCayleyPolynomialPullbackBridge.lean",
+      "sha256": "342cc9d754f00486e6eeee2bad36546fea3edfe6cd289f4983e194d49eb25f98"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2TranslatedChartHaarNullAdapter.lean",
+      "sha256": "8ccf55e325c6b58e086a27ad328b0b431aabc9d3268e2f43d803621d4a675290"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2TuranBesselCovarianceAndDoubledMassGapBridge.lean",
+      "sha256": "535f144d828db0e18822e5681f3f25b198deaa5bdb5e3f1cf9caff9a071c701b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2TwoNeighborPinnedHessianConvexityBridge.lean",
+      "sha256": "71266e1c707f3f72bcecb93a644f38c395e0bd59d49bb1cff3cb9a0d8a058c28"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2TwoSliceMarkedPeriodicTraceBridge.lean",
+      "sha256": "d183d383ac1465df937270343c3367ce52a6a5905c22c156e7dc0c3af10a8404"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2TwoSliceMarkedZeroSepEndpointBridge.lean",
+      "sha256": "c3a3502240d173be811f8989c0c84cf60397bb4f247e2ec769e9e5f384aaef37"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2Unconditional4DHeatBathBubleyDyerSpectralGapBridge.lean",
+      "sha256": "29e2828d234204a8721b257ec2cc951cfb49432091842b83f153544e76307af0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2Unconditional4DHeatBathChordalW1SpectralGapAndMixingBridge.lean",
+      "sha256": "f47330a96e07d0be5e3e88cf3a1f4bcb07cff6be831d516a3ed0d329871f87f2"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2Unconditional4DWilsonBoundaryUniquenessBridge.lean",
+      "sha256": "7d56c07771f79aeba49efceb58b34ed80f539b91ca407d67e8a6fdfa648095c0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2Unconditional4DWilsonExponentialCorrelationDecayBridge.lean",
+      "sha256": "f429833fb8fa13c2ff28a63504d33b397195264246b851b844df2bdedfeaf400"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2Unconditional4DWilsonInfVolOSHilbertAndGapBridge.lean",
+      "sha256": "d89347c13ef5cda31a104679c72644aa0204f17c3ac572346f6252dd29f7ae0a"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2Unconditional4DWilsonInfiniteVolumeOSStateBridge.lean",
+      "sha256": "16f4b503070f03b8fb53292c827666e05dfaac1f00c99309ba46edb8ff82bedf"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2Unconditional4DWilsonThermodynamicLimitBridge.lean",
+      "sha256": "694b4591a26ea158623682b663a36386ff6acecb21bb2ce4c37a5df9618eae28"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2UnconditionalPerronFrobeniusAndOSGap.lean",
+      "sha256": "791d444aab1ea64ee462edbdce4005211eba55c9d584641ef4833e703123a164"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2UnconditionalW1DobrushinDischarge.lean",
+      "sha256": "0a28ffdf07bab9bd69bdec4ba861f0fd2091e722bbcdbba88eae9deff7380f41"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2UnconditionalW1DobrushinWindowBridge.lean",
+      "sha256": "0195e6760cce39c7560df8e6de3b0c8ea850fc86a78751c1946ce0333e4e6f4d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2UnitaryTraceChessboardEscapeBridge.lean",
+      "sha256": "62407142c411550782d1acabfaae3ffa19dcaeb74acb798f5e78d162930b2e9c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2VacuumOverlappingBlockComparisonBridge.lean",
+      "sha256": "b0a910692a8bbfd25c8a2b48f9a09ed111975eb582dff8bf567d36759b33a83c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2VolumeUniformHaarJacobianConvexityBridge.lean",
+      "sha256": "cc9906778561ddc821dc406fd5a274bd4d5cb23efff900138ece8dee4bf33148"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2VolumeUniformLocalDoobEscapeBridge.lean",
+      "sha256": "71b847865c425483907b5e56bd7b2e7515cd6eb592c360047a4bb2894efb0868"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2VonMisesFisherAllCouplingGapBridge.lean",
+      "sha256": "dff6d4eccc8a86162229b3619cb1dbdbd70d39e8965b5eb9919ec65eb3f7aa67"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2VsU1ContinuousHemisphereDefectSeparationBridge.lean",
+      "sha256": "2a8e38860c97785df69c77029c1d09e559e0baa6a754db08723838fc2bc70990"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2VsU1ContinuousSingleLinkVarianceSeparationBridge.lean",
+      "sha256": "4e024a2d5ba7942fff2a227044945c97360642f766bc6bba9db3050e2bf5f87f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2VsU1MultiPlaquetteAreaLawRatioBridge.lean",
+      "sha256": "7acb9ae134e6a097bd05072098453e662fba65af661a1d864ba886c1813c56ed"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2VsU1StringTensionSeparationBridge.lean",
+      "sha256": "d4f5fab4a89745fc0cb95460dd7bc19a85eb8492061dd367dbeb36dbb83f2aa7"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WassersteinDobrushinWindowExpansion.lean",
+      "sha256": "b8c61c06388966376f542f34194e968986f9c2267d814fed49c075ee748bfaf1"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WeakCouplingCoercivityAndRGStepBridge.lean",
+      "sha256": "89ca28b34c2e395ac9cfaf0c5e2aab55c305d0424f13faabad4fb551adf3e10f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WeakCouplingFullChainClosureBridge.lean",
+      "sha256": "771240eb9c236a919e59e7e374b0604eb1adb93e8981f7c5ccce940c72bfa485"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WeylCharacterBridge.lean",
+      "sha256": "ac2bc61a09c13fd4f4469a4a83b177857400a6731323861244f083a52564439d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2Wilson4DLatticeGraphDistanceBridge.lean",
+      "sha256": "95b2fbc919283b5c0514b5fb8214a981bcdb82f13e7c03cc7d4a4829ed13494b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2Wilson4DUVStabilityAndSchwingerDysonBridge.lean",
+      "sha256": "fe7415c382d23e536f7553aa8f073ad208f507d01b893819fc66a54a3bc6c958"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonAllCouplingPolynomialVarianceBridge.lean",
+      "sha256": "04a9d7287585eba595f1cbdabd2bbb61d33048a6e8377293aa71325b23093667"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonAnnulusPositiveLag.lean",
+      "sha256": "0cf60fa1a9ab2e6fee7e067dd6a4b3570d2973ed71bfb21285be12879ba3be67"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonBadExteriorEscapeBridge.lean",
+      "sha256": "92888c825928d5fc3c2e9a8137668ced9a7eb7df7ad762dd2a5190f68bea855c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonBlockAvgDirichlet.lean",
+      "sha256": "f52d6fef8d4e518f1a51bb53755530124c7e230a27e9d37f11759e0e6c57047e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonBoxCouplingSensitivity.lean",
+      "sha256": "e332e3a8dd79937cb8dd7cb4211458af7a4d4d1b2bfc318c6de36bd7ac9017b6"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonBoxCubeDeficitDivergenceBridge.lean",
+      "sha256": "0bd42034c4bf272e4c106d31e9eecc6325f0583ec252f68a4317989d2714cc9f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonBoxPurity.lean",
+      "sha256": "051c84d2715cef2c673d33330f1818267476328e54f5a850565d402b77df1460"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonCenterEvenQuadratic.lean",
+      "sha256": "824c0dca3ed010b71130030b0e1a2e5de6a091d4c4e2c9bf46236fdd1c5a233b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonCenterSymmetryPolyakovBridge.lean",
+      "sha256": "53a21d8ea2dbfd188724d5505f75d89b9502935a8429fa75c23df48f3497079d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonCentreOddContraction.lean",
+      "sha256": "2cae864c76f4e626e2995dc325bcacc7c16f1843990f424ebf041f2cba9435da"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonCharacterConvolution.lean",
+      "sha256": "8209a8b21d3470d6d3f1d8b9197d95befdaae613ac0f202323b453e482fa1eb4"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonCharacterPolymerExpansionBridge.lean",
+      "sha256": "7a3eeadae35b56f4e5173d16b0379033df3692b57f042ba45e1831564af1597b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonCheckerboardPlaquetteDirichlet.lean",
+      "sha256": "0dab20bbc96efa3caae5d72ad8d2f0f37e9f823a649632b082205b6d60511816"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonCheckerboardPlaquetteGeometry.lean",
+      "sha256": "21942e2c14dd05b05360a45e946be0ab9e8775fbd74f0a6456fe12960959ce2d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonCheckerboardPlaquettePacking.lean",
+      "sha256": "2e5753600bbd881d2f2cc467f5fc90f6ecbc63c65813aafdf6b91588c14bf051"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonChessboardThermalTail.lean",
+      "sha256": "6ad1c4279d1061608d7c2ea2c3801c498f9c93ff1efc70a700edeb9459c9c944"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonClassDensityCrossing.lean",
+      "sha256": "55f2ed26eb3387d1102669143071b5162e38195d64d831229d998dbc708b7af7"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonCofinalContinuumBridge.lean",
+      "sha256": "82f23d4bf6ca08378c4deec3ffe71722052fc77f47545f5879a45c779b6bb9b3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonConditionalCharacterBudget.lean",
+      "sha256": "98c92cc92d241218d53d85005843e53a3901d7e76aa82a67a601d45800e04742"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonConditionalExpectationOperator.lean",
+      "sha256": "18a11ddec237808312d51e1864a4a592b6f60844553d8b78373c327a109549a5"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonConjugatedGroundSmallCoupling.lean",
+      "sha256": "350912681f549d96988ba4176920fdd2cdfb6e2f3d10f419f5863f9a132abd67"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonConjugatedMarkEquation.lean",
+      "sha256": "d201f606521679df96189a794d0cc7ab2f6a69fe1f5310bd471553a73739c1fb"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonConnectedCorrelatorDecayBridge.lean",
+      "sha256": "71eaab9ac352b90e6fab622a5aaa6148bc06569f5cb0ad2237f90e67dc4298f8"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonCubeDeficitSchedule.lean",
+      "sha256": "87b32b0ffa7fb8f4dcbcad79d82a4f9584bff2fe32381d2d2bf6e9e148608501"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonCubeLocalCancellation.lean",
+      "sha256": "50f1e2ddbce9267fcd81aac3f0449fbbcf26e4efa9e094b54add39e1acfff3b2"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonEarlierThermalContrast.lean",
+      "sha256": "b43a055ad91a908a2715d2de1bf2b3c7a3cde726435542c77fe3b6df1396dee0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonExteriorLowerComparatorBridge.lean",
+      "sha256": "969570dbf46beb5de29c81274536aed7403996e10eb09b3e82bf852e6cf1a638"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonFreeEnergyAndLargeFieldBridge.lean",
+      "sha256": "baca973676de05e7f7b2d594b1b2fb00ce88fbffa07a11cbbcc9d9a524f8d2a8"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonFreeEnergyConvexityBridge.lean",
+      "sha256": "2590d6eebd59e1ebf32acfeb6e8eae778e935ab3dac2553418d7f8b4645f0773"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonGlauberHeatBathUniformGapBridge.lean",
+      "sha256": "c9a2317ee88497a8726918409fe6daea4b47dac250fe8e494b6c46f608222a3f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonGoodCellCoercivity.lean",
+      "sha256": "b592718810b5e62091e05bb20c03c8f108376aa12efcb762284ea45f59a4ca38"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonGoodEndpointLocalization.lean",
+      "sha256": "7079feae86a77612ca1a3c61007737433b7c0e9cf3eb6186b9d9b3ad2142b7b2"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonGradientDobrushinMassGapBridge.lean",
+      "sha256": "38b73881e75f890b62a35ba4e4487f9418f296c2d2a8a1782ce47e31e296765a"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonInformationGeometryBridge.lean",
+      "sha256": "346cf62ea567fccc769c1c2bd6589086e4c9f269e47d56764c179df9186e59ec"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonKLSusceptibility.lean",
+      "sha256": "cfc8386fbee8050891cefd2cc7cf6f69ad5a651b62a4754cbdb4d63de0cddc2d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonKineticEntropy.lean",
+      "sha256": "e667195787052ba3d48ab7e5b4cc5d510af815cab7acb977750681d034897279"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonKineticEntropyUnprojected.lean",
+      "sha256": "be6fee4264452a3fa2c2b9b3280588cb0a06f653da74c8d1296d298532176d4e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonLagGoodLocalization.lean",
+      "sha256": "e5dda61e32447fda8941b759cd7a0c5259990dfc29df9ba4e8aad0799c285ab0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonLatticeMeasureAndTransferBridge.lean",
+      "sha256": "d2537e88fc806cdc20c2a1c7460263a2df32255bbf6bc1e663f604fcaa78bc44"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonLocalDirichletUniform.lean",
+      "sha256": "ed7b80bb787a5f8c96b5fd936cd0019cbf461896d16c704c3061cc70f4a65d53"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonLocalPlaqJumpMomentBridge.lean",
+      "sha256": "3e67a9e1aea83de6d64f62cde35ad112be88a6f3c507590c51329869dd46f786"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonLowEnergyExteriorChessboard.lean",
+      "sha256": "c5a07c9b73189b2a93c6a1a0df8f297d832f2bf2f9abe4c1722e62616bb23b4c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonMeasureAndGaugeBridge.lean",
+      "sha256": "2b335805c645f80a15664a0dc65fb660f128638d0ab122d249309012a593a489"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonMeasureAndSusceptibility.lean",
+      "sha256": "e053411e2a9115f1f73300457b9d35abc1588f876acd23d2c78f55361ae5f192"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonNestedBlockingInstantiationBridge.lean",
+      "sha256": "74db9ef637802216d14e0dda1ddec328b59a2f5bfc30cb6e6a02813e2d3afaf3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonOrbitCellCoercivity.lean",
+      "sha256": "cc32172789633788f13658020ada564977b1357508cd841931d4716767c1d424"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonOrderedPathLaw.lean",
+      "sha256": "2afcf1e1a0cfb872cd17a8acce4b79c29ebcc49b356acba7a4016d7d600f1d84"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonPacketSlowModeExclusionBridge.lean",
+      "sha256": "12be4e97545a58f058729cbf1ed3fc9eb19861dd3010e5e9e5436f3edbab80bc"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonPathFourierBudget.lean",
+      "sha256": "497ad77265c6cabd918dffd8074d8a450192944a13e31b4f7deb86caae675abd"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonPeriodDefectSecants.lean",
+      "sha256": "7d211b6245d3ac14feb606bdd4416ba71347851e12a1ff915d889ff93b114c0d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonPeriodicKLReadout.lean",
+      "sha256": "25f7338cd69f4b9bcbdb1c20204488151be8cc00e60d899a7d64324a294db5a2"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonPhysicalBandExclusion.lean",
+      "sha256": "ccb13019c44f5533152590cd455bc2282f261c5016eee58d4bc02e92d7413980"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonPhysicalMixingAndGapBridge.lean",
+      "sha256": "ccf54ad9c924d692e57d3567bdc96ac222d9585e1314475482c2d9c66a018032"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonPlaquetteExponentialTail.lean",
+      "sha256": "cc52f28b60576cefc9d8975b4886499743598b9ee8012a7400ce690067063949"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonPlaquetteProjectionGram.lean",
+      "sha256": "457f842538981331687e2a6430157b7614464a7d2fb0a0d7341ee48c36fb5263"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonPlaquetteRowDirichlet.lean",
+      "sha256": "55ed201e9152bb88de188eb948572b83eeb848897425b5cd4b7115922e6cf1e5"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonPlaquetteRowRefresh.lean",
+      "sha256": "5d5aea3c98dbd1a4c5c23668958cdd6068df7a87ce7446060fa8d687b5167100"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonPlaquetteTensorConvolution.lean",
+      "sha256": "8326b948d411cdd8751a2d312ccac22f7ae746d04357de69857d58684be38097"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonPlaquetteVarianceFloor.lean",
+      "sha256": "ec651d06e06765ce5c2fd6407c6f138f4b5e4733426a86ab9928e9e2f7ca6850"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonPolynomialVarianceLowerBoundBridge.lean",
+      "sha256": "1302a31d2c5a7cf8052ee38a4ef1dee30563270721915234549f0d6708ec5099"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonProjectedPivotVariance.lean",
+      "sha256": "3da4f69a31174e3aa4db0279fa75ec4ed3694e091a5e844362f0c94f7e0584f0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonProjectedWindingStrip.lean",
+      "sha256": "30b56a749fe69ba59897161f16bf7ad9d85035fdc3be67f0684e3f991bda4b8e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonPurityAmplification.lean",
+      "sha256": "197ce96b8f1ac3a58f1335145e83d1461f5ec2261e4c66ae3ab2b748193d74c5"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonQuantitativeCrossGram.lean",
+      "sha256": "59a6fd9aadb616e5dc162c709edbf1eb1b29705b5e3782dd1e60e473a36c0e80"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonRectangularAllLinks.lean",
+      "sha256": "5e3c9eb522db06d64de69384370f5e21271c577fee0bcdfd57e69c3fed856ecd"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonReflectedTransitionAnnulus.lean",
+      "sha256": "33f28d9e46abdffcd40e2a93e55770b8adffdd90a8c7f0e0acad4177c47af41e"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonRelativeVarianceThermal.lean",
+      "sha256": "ec6be30305d53ff8da531ba2423ea32c372534f437075464e9d97adf7a107d53"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonS3SharpUnconditionalDecayBridge.lean",
+      "sha256": "395a13c323e5f76330eb2047c11db51bd3bfd22e7cf2f4503a608d199c7fbe35"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonSameMarkThermal.lean",
+      "sha256": "69bfd1e005f69d0535bb868d3be3e72167188ee61523f0ef4d7193989b607ca3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonSlabSurvivalToContinuumBridge.lean",
+      "sha256": "1089c4448801e74050b70421aa705b07b4607a785c29ddb43b740cfb94c008db"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonSmearedDirichletDischarge.lean",
+      "sha256": "16b90349e51080a2a6f8db2389278e51cdc1b2f15c43e297cc0069113681c340"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonSmearedLinkLipschitz.lean",
+      "sha256": "03ccc2fd2fd0af11862df754057b5b20467912932191f07142423377e57dfb6b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonSmearedPlaquetteDirichlet.lean",
+      "sha256": "240c6a8f3709a65ea7cb8060b83f7936bc71d5c0f4c86c55976e9461db23ff29"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonSpectralGramObservability.lean",
+      "sha256": "1fe0f4006fc5db8a8604452b8d44959a7a1316803aa61e34db34becbb47db212"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonStationaryClassDensity.lean",
+      "sha256": "611e00b446974a6d60c0c7dbc69ca3de9b455acded5f2e1c0b2ab820f9b2abd2"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonStationaryCylinderVariance.lean",
+      "sha256": "1b1ce003bd38bd9ed174c7a1e3d5922b4eb05bc7a1b6cdc45c6d0d7a692b6203"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonStationaryExponentialDefect.lean",
+      "sha256": "277c2034137da9ec2fd64f24b3eb5e490b774b7c595c80f0b8fd9be04c63e4df"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonStationaryPlaquetteDirichlet.lean",
+      "sha256": "1281687d5610494085ab8c2fca1ec06598babbb7bfd78dba68ed8005813c841b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonStationaryTemporalDefect.lean",
+      "sha256": "c26b12a018d94080965637ea5e98d6c6210bb20a1959f77e19dfdca950f0d566"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonTemporalDefectBound.lean",
+      "sha256": "b9b3f4eff516733620e4981db6b5a7c9a0a883a68681ee5149dbcb227080f567"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonTemporalGaugeUnconditionalDecayBridge.lean",
+      "sha256": "cefb7e9432a70d406dd0b31719aacfe75494d02fce1e8e062465ab0ceb1daef0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonThermalTailPurity.lean",
+      "sha256": "a8b25c5e8a04c9b1e32066e0c6168cf5d1a49a65793b5019beaa04026ea30065"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonTiltProduct.lean",
+      "sha256": "0247e0394d5383939bfd6fadf2168d30d4f759f09882c2c916075875000571fd"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonTiltTranslation.lean",
+      "sha256": "beddbdf10b9659cf9dd53e68da2d564b61aa43e38dcc73f570925887f4b79e18"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonToronNullSetBridge.lean",
+      "sha256": "bfd43665bf7be4badfa132c685e2cd5110cb8caa3487bc5650486bc5b472b373"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonTwoSliceClusteringDirichlet.lean",
+      "sha256": "0d0f903e0188da1b4d3ff661af0fa6328a69c170dec32e8ab8ae97174939a45b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonUnconditionalCovarianceDecay.lean",
+      "sha256": "e1d678530cb71d65101210a0efd0f641e7849f02147a001c9bf2e0df3e8a9df2"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonUnconditionalPoincareBridge.lean",
+      "sha256": "ac773d977b2c923c07f0c1db435f3f930eb90642a2d494801a131b908f9c4782"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonUniformVarianceAndSpectralWeightBridge.lean",
+      "sha256": "e8b6bf74d128e519309c74142fdffc3dddf034068c7e8771e03de82ac6fd62d8"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonWeightedClassDensity.lean",
+      "sha256": "870fe71af19c34453264287917be57ee4f619426098c80567511cd131200d3e9"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonWindingBlockUpper.lean",
+      "sha256": "e97f8adb958b72d5924bf7dfccc7d08050c42e59736b29c66725730d461d0ab5"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonWindingBlockVariance.lean",
+      "sha256": "2bbff3d7080c611e429b6fa6585f9e2ce6b16dedb8070ef0e48980010203559c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonWindingCentreCrossing.lean",
+      "sha256": "7e3448807abb2596d8b7e5c900c6ae6de8372dd91c1fbee98f78f344b3e13598"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonWindingKilledRoutes.lean",
+      "sha256": "e76bedb3c0c89bcf406cfa686afd254e40ce86759f9a6327bf985d50e3e0f325"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonWindingLongJumpLower.lean",
+      "sha256": "56d7d3a3f9630aac24dbe74d6f775b1a4edb6faaab54eca524c84607f520831b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonWindingOrbitChord.lean",
+      "sha256": "e4a38996a7a04d16d69782c335c01ad943092500daaecacb9e68e9d1b1550c5f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonWindingPivot.lean",
+      "sha256": "640c33c7294111cf3835693b9c9c56c4b57346bbe559924c6d03991f14494579"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonWindingPivotAffine.lean",
+      "sha256": "f8d55032bec7fad6287341833fd1d593be7532792b9cf2207cbcbea2c832f64d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonWindingPivotDissipation.lean",
+      "sha256": "2723dcbd8c19f98b6e9bb1c930ebf4aa155bee9a7f1986aca7cddd4bde18c573"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonWindingPivotPi.lean",
+      "sha256": "b3fad11083c2304dc45cff4d1b30e4880d11dd6bfbcfe97b1b2446e4a4d07ac7"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonWindingPivotProduct.lean",
+      "sha256": "7556824210531d2b0a4e2f8de32b62a99917e6c8952221ecef3f2f508a4e5867"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonWindingStationarySpatialDefect.lean",
+      "sha256": "5502c7bc60f2d6ee0a2b77895b2ee2c0e5ffbe0b3a9a64ddd2f3e94941e20087"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonWindingStripHaar.lean",
+      "sha256": "da0b0d52cda4c6132b09a9a146f2cc8e28e90efc738289f359018cfe80ad2872"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonWindingThresholdCoarea.lean",
+      "sha256": "8a7ca476ddc2c5c4e40c0121de8f20f7e43258bbf21938ca6f74353071d05345"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WilsonWindingTwoMomentLag.lean",
+      "sha256": "63679225310027ea81debc4086f9623c8296ab1ae3d7b759493e37183514ea55"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SU2WindingPolyakovTerminalDiagnosticBridge.lean",
+      "sha256": "3f84fcfbd19b70cb9a85363bed969c0e9c7894b9df6573f2086e2a961f5a0046"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SlabTransferChainBridge.lean",
+      "sha256": "c4f10fe3fc271824bf8199af1e7f9d999ffe2c712fd15d5b0e78fe680d1c44f7"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/SlabTransferDecay.lean",
+      "sha256": "d8a94821e218dbfe9f80e43b2f2d217ef2774111b8bb24ae05291d9e8457172b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/StrongCouplingTransferGap.lean",
+      "sha256": "fc73b923d49bcf3c5fcb4a67b3bb9bfe81725fa3f78f9345195737881ee3d346"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/StrongCouplingTransferGapClosure.lean",
+      "sha256": "ce042eb16b1ef6b3c9cc3d7b04ee4f74b750cc620ca2da4ce8b162c12b906a07"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/ThermalPartitionPurity.lean",
+      "sha256": "a1b0f8b518885b4eee899dbbd14024df630ca68b7ef6ec1a9fad7f8f39cd587d"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/TorusChessboardEstimate.lean",
+      "sha256": "eca9577ee88bdf5bfd07eb673452e49ec13ed15bafd4a540971ac6f6a9bc3afb"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/TransferGapFromDecay.lean",
+      "sha256": "675c7f942bcdfb84b5c8386cf2bc060b0f050a8fad354f4c94dcce9d3dacc0e9"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/TransferInfiniteTimeLimit.lean",
+      "sha256": "50a9c6fdb77a2a9dae985de9bfd46269402ce8a05ffbaa191c2128acb64bc889"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/TwistedBoxFlat.lean",
+      "sha256": "4adc26fa830e02659a3eacbf58e94c44d7749a87517347793afcd6575ef8c3b7"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/TwistedBoxTransfer.lean",
+      "sha256": "dda7fb16167e605cf9503a61dea5dcc77ca66bbed32f6ba876370be2781ca1f8"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/VacuumThreeSliceLawWitness.lean",
+      "sha256": "ebc1255937785164a0f43d97f7b8bb73fa470882b9a86d4340d2b3b7757de3f9"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/Wilson4DPlaquetteAnimalEntropyBridge.lean",
+      "sha256": "06bbe6db3e5e447bce282a56e80895f81ee85ba6cb125acb5a6f69720a8bab48"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/Wilson4DSurfaceEntropyAndUnconditionalGap.lean",
+      "sha256": "6597b3d7b20e390675959fae1b8421abfd858acf33d560e2ee973b06aee7d3be"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonAcceptanceRatio.lean",
+      "sha256": "fd1c989e4d1958e54a3a8d2145b78904ac2fc02807436d26edde02b9fd0c05ca"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonChessboardAndClusterGapBridge.lean",
+      "sha256": "74a6dc727dccf784cf983853ddd2bdbe3b61abc25689bc17ec67207c6b7fbb19"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonChessboardLargeFieldBridge.lean",
+      "sha256": "024953253f7e4e1830841cd453b34b590bc877943cf3724de462aeedc8eeb022"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonChessboardLargeFieldSuppression.lean",
+      "sha256": "8ca3520a0ed8e980e0b6e5558e2766311c2d6f0dd3b2f94a88cb3151b2e075a6"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonContinuumLimitOSReconstruction.lean",
+      "sha256": "8cdae20e3a4598a57643a4fb370d94db80ca813c114802246e233a8c09867d11"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonContinuumScalingAndNontrivialityBridge.lean",
+      "sha256": "8e0464a73ba6beceb48ea3a7905d18ea55cac708782a481a8397f8bdcfc900a7"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonCubeCovarianceShells.lean",
+      "sha256": "c96b7a7e1d89c34bf50645fd28fb11ce0e064c811926bd5e7f5b6d59fbc072d6"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonCubeDefectResponse.lean",
+      "sha256": "5b27381e6d5f6c9d0730623fa4912309a8da69ddfcfae0b1016523fb3031c814"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonCubeMomentSurface.lean",
+      "sha256": "9a8d1091952d8c4720fd78b6d065f68d82bb6e13f0aba8bae47c3b93fd56ed97"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonDirectedThermalDecrement.lean",
+      "sha256": "3ac03676cacf7af0661158a822a01f5d61e9654ad90b46e8b63abf4e55daf380"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonDiscreteThermalSusceptibility.lean",
+      "sha256": "f5b7d63ca33caa019301ea629df87dcc03c1750d4a87e62839d7aa2433313dff"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonDobrushinCovarianceAndUniquenessBridge.lean",
+      "sha256": "9ab73df0ad87a32d0ccb03a70a38974fe63ade95b16381d4a3c899fd2c73b0f8"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonDoubledCubeCovarianceBound.lean",
+      "sha256": "2887ab4e4432e892fa956e59b6937e9dd487fb423d2d422348f53a2d4fc9b2c0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonExactFiberDecimationFormula.lean",
+      "sha256": "182773e0ace9a851174bba05fc98ebf630526a57fdff7a8457eadebe4e6148f0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonGaugeCovariantRGBlockingBridge.lean",
+      "sha256": "3f39fdf33cc227aa0e4f6d8b203030f6a388510d48f95582d4ae56d625d13529"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonHeatSurvival.lean",
+      "sha256": "a663d5a323687db6624262184cb4662d689d48fa02459d73a5421abe1116364b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonLateTranslateSpectralExclusionBridge.lean",
+      "sha256": "99143b41082e31653527363bc92d69111e2172975d89ece5bced537c4d96000f"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonLateTranslateWindowCriterion.lean",
+      "sha256": "2964fb6f10637fc8fc0a46dedc48b1a224076ba6ca9212d43c3bc0ae466fbabd"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonMakeenkoMigdalLoopEquationBridge.lean",
+      "sha256": "570356acf87f7ce1702f05e7fe5e433e327f954efd77025dd627748c22ce0889"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonMultiLinkDobrushinUnconditionalGap.lean",
+      "sha256": "d2344a624fe9b7b2590026b952a38e49295f29fd6cfbed659a3fa4b4c2c67936"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonMultiscaleRGAndCrossoverBridge.lean",
+      "sha256": "65488cec8dbe291bd6ad9844d6b94891e7008859ce064d998a253b6ce0970c10"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonOptimalCouplingAndTensorizationBridge.lean",
+      "sha256": "2dc0e2925f585cd5628f3584617f3132b57c3ce4e3f3bf82c20ed8dd69ae5bfa"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonPerronFrobeniusVacuumBridge.lean",
+      "sha256": "34784b64cc8a8130558da4a35e4d3e42d43a316a8c7ff17979bdc2682641e770"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonReadoutGeometry.lean",
+      "sha256": "7b09796d7876741bcf93230574991e703b3e9bdecc13884acc0db96219960874"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonSixStapleEffectiveActionBridge.lean",
+      "sha256": "09d24ae53078e5098abec425159db29bea28a2d705b28af86e21cb6c1dadc87b"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonSixStapleEffectivePotential.lean",
+      "sha256": "1455eb0c2cdb4ed8c2cbdb33984ab7369fb851bfa95fdefede629f54dba47018"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonSmallFieldTwoLoopRGBridge.lean",
+      "sha256": "198e4ece7d87179fa9adf005169de56ff2cdc3fbf442641cea6a446976bd35c3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonStressMultipletInfrared.lean",
+      "sha256": "f247440bef2e2334ec0e627ad2101fcc95f8c87d95ed44ecc878cbb69544d220"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonStrongCouplingAndOSSpectralBridge.lean",
+      "sha256": "7e0daf1299ee5518a19f24d29371562b49e973ab7e7d08116e8d2068cb3989aa"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonStrongCouplingHaarClusterGap.lean",
+      "sha256": "60738b3b0d5d78d9300387d515571e3371b060eeb2914d76abf3c5e6430b8148"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonThermodynamicAndContinuumCriticalPathBridge.lean",
+      "sha256": "33e5ec3351ac9d6d5e37420be15261177b916b25c2825f4a5f93d19ca9c08890"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonThermodynamicLimitAndGapPersistenceBridge.lean",
+      "sha256": "d1e2a00d2546dd097ecd11972948f4edc37d401fd218c53832555c86e141a7e1"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonThermodynamicSubtraction.lean",
+      "sha256": "31729340ca9e87fbd80cadf00491b1e03ad4c1fc170c3a315d4e9e86287d8968"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonTimeMomentCertificate.lean",
+      "sha256": "8cc6d65fec171029a1a158e32e32dc06d9de4808513b950ae62e616700fe81c3"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonTraceInfraredShellBound.lean",
+      "sha256": "037026d0421a046f274f945c2dee8482d80ac17b2458d2b8b0d1dd84f4158fd4"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonTransferClusteringAndCriticalPathBridge.lean",
+      "sha256": "15b2e3d0a0e57dc09ac423b60f42d45aaef953b54a0c19df3c7232f209af1c1c"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonTransferOperatorBridge.lean",
+      "sha256": "e419b160629daf7895dcf042870ca3e62192405549c641b923bf7ab1ca0bc7a5"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonTropicalDobrushinClusteringBridge.lean",
+      "sha256": "67d0fa4e69a8e4cebf3e021604f810330f7be435867bf3664523de8fbaf769a2"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonTwoScaleDisintegrationLSI.lean",
+      "sha256": "11507daec4162e32cf0501f34092c67e723b2b146914594dcf6ee81bb25b34dd"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonUniformMixingAndRGBlocking.lean",
+      "sha256": "6603612bf9105e25dc14dc18adce0e23e140683f8f0e5ba689a76c29f78966fb"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonWeakCouplingChessboardDischargeBridge.lean",
+      "sha256": "47acb1fc4f1e160d339df302b43fe96ae4233416954be905217f73ae4cf45cc7"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/WilsonWeakCouplingLargeFieldSuppression.lean",
+      "sha256": "670cbff2a61dd39623c0c163dfa7a214d765c9bf7a5591ee0364cc2c75f8d1f0"
+    },
+    {
+      "path": "submission/math_ir/MathIR/YM/YMMasterSynthesisBridge.lean",
+      "sha256": "40e253b40be0ea2b0f80e6c42eb39dad722c2b11e0e222678f18a4c82236d224"
+    },
+    {
+      "path": "submission/math_ir/MathIR.lean",
+      "sha256": "5dd4435210ef9ca93754e142bdfba0812675022298a2d9f4088aaf296b94e292"
+    },
+    {
+      "path": "submission/math_ir/lake-manifest.json",
+      "sha256": "e38139f71109961a40c515de8eaf2ac3081cf69c41f733760fb620dbe29b454d"
+    },
+    {
+      "path": "submission/math_ir/lakefile.toml",
+      "sha256": "429e4e6b80b8c27f9935ff92748c97598d3e1d11fb75ed59de9db4e8f08ddf74"
+    },
+    {
+      "path": "submission/math_ir/lean-toolchain",
+      "sha256": "2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e"
+    },
+    {
       "path": "submission/october_bridge/.gitignore",
       "sha256": "fde850d24186b6e99c8c0debd641fb3ab85198b109eb66f71a1fea02bd6ea1b3"
     },

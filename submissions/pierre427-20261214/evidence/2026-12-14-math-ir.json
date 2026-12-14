@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-14",
+  "package": "math_ir",
+  "source_commit": "67a73125d2d89a2a5c7f855c3fa81ad669e0b321",
+  "lean_toolchain": "leanprover/lean4:v4.32.0",
+  "upstream_pin": "leanprover-community/mathlib4@81a5d257c8e410db227a6665ed08f64fea08e997",
+  "module_count": 586,
+  "integrity_passed": true,
+  "sorry_hits": 0,
+  "build_target": "MathIR",
+  "build_exit_code": 0,
+  "build_seconds": 19.74,
+  "axioms_observed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "notes": "Curated transitive closure of S1-S6 Balaban/Wilson master bridges and NovemberBridge dependencies; verified on macOS with warm .lake cache."
+}

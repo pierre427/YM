@@ -3,6 +3,10 @@
   "source_repo": "https://github.com/pierre427/solveyangmillsmakenomistakes",
   "source_commit": "67a73125d2d89a2a5c7f855c3fa81ad669e0b321",
   "upstream_pins": {
+    "mathlib4": {
+      "repo": "https://github.com/leanprover-community/mathlib4",
+      "rev": "81a5d257c8e410db227a6665ed08f64fea08e997"
+    },
     "ym_core": {
       "repo": "https://github.com/yang-mills-group/OpenAI-YM-20261028.git",
       "rev": "3456e5e75cf8d4cd558955a5c7638fba2d68f464"
