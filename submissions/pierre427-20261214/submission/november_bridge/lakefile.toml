@@ -1,0 +1,20 @@
+name = "november_bridge"
+version = "0.1.0"
+defaultTargets = ["NovemberBridge"]
+
+[[lean_lib]]
+name = "NovemberBridge"
+
+[[require]]
+name = "yang_mills"
+git = "https://github.com/yang-mills-group/OpenAI-YM-20261104.git"
+rev = "c1bb5a5566b2bad9d593980d470439f815895317"
+subDir = "lean"
+
+[[require]]
+name = "math_ir"
+path = "../math_ir"
+
+# Out-of-gate receipts. Not a default target: its vendor closure is about 37,600 modules.
+[[lean_lib]]
+name = "PublishedReceipts"

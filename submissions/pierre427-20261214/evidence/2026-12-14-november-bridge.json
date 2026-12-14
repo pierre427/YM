@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-14",
+  "package": "november_bridge",
+  "source_commit": "67a73125d2d89a2a5c7f855c3fa81ad669e0b321",
+  "lean_toolchain": "leanprover/lean4:v4.32.0",
+  "upstream_pin": "yang-mills-group/OpenAI-YM-20261104@c1bb5a5566b2bad9d593980d470439f815895317",
+  "module_count": 101,
+  "out_of_gate_files": [
+    "PublishedReceipts/PublishedNativeReadout.lean"
+  ],
+  "integrity_passed": true,
+  "sorry_hits": 0,
+  "build_target": "NovemberBridge",
+  "build_exit_code": 0,
+  "build_seconds": 25.27,
+  "axioms_observed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "notes": "Curated transitive closure of headline November gap reductions, obstructions, level-zero contrast, and 4D SU(2) cube-seed doubling; verified on macOS with warm .lake cache."
+}

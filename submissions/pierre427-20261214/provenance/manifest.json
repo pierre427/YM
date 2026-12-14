@@ -2368,6 +2368,438 @@
       "sha256": "2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e"
     },
     {
+      "path": "submission/november_bridge/.gitignore",
+      "sha256": "5375c2c5e323f40c0031aa8c82f66bb9197214001039e6a8c9ff2a5eb3aa24a9"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/BidirectionalLoop.lean",
+      "sha256": "9bc8bbf00ab441261645739bdbe069ce2843b9d4e51380e2ca5ae36131e6681e"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/BidirectionalLoopTarget.lean",
+      "sha256": "b64fc2d1538f33ff14a889c0af9a0d6baac366c1c43d56763db8d363c913e062"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/ConstantInsertionObstruction.lean",
+      "sha256": "693dc4571f93f63862a3e6f5adfd6de23a1a2905c0bf0899367cdb2937615e66"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/CubeDeficitCore.lean",
+      "sha256": "e5797d64973fef91efb2113bed29fce63443c47cf20435177c04444f7e664466"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/CubeDeficitCoreTarget.lean",
+      "sha256": "7cfae6bff9592dd8c3f3cef7d6c7789d43da2807cca4f2a72ef81345b2d422dc"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/DobrushinCubeSeed.lean",
+      "sha256": "7a2c6ead702eadabcaad2531d64a318b802d60514eeea6215a7e829f3edc2d1e"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/DobrushinCubeSeedNative.lean",
+      "sha256": "8f265b7e4f825d7248d6f59b64266611a739d0e8dd143cbd01757ffeb442f39d"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/FamilyOExponentialDecayBridge.lean",
+      "sha256": "66f7e9c8ec89283486fc1ad430796a08541b5d30b0c140ada2338a399bfc40d2"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/FamilyOFieldDictionary.lean",
+      "sha256": "ffdeda0ea3e1548596d284655fce89ddbb0fd9a3940b191d3d1b96ab70ad1d35"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/FamilyOMarkedSlabOperator.lean",
+      "sha256": "ff2e600e2474c7748afea1feee54d9d65ef0e8d784e9cbc5bfa81cac52442493"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/FamilyOMultiSliceWilsonTrace.lean",
+      "sha256": "b7a47a704e2f1719739d7fb608e1947ec8db228bf42e277c313d71aaf0aecbaa"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/FamilyOSlabTransferProjection.lean",
+      "sha256": "21a2e60ad33844182540665ad3be5ec74a4dd6a15c80f6ccaef4655a49a0a628"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/FamilyOWordSlabMark.lean",
+      "sha256": "99f96df350a2b130166a42132c3e6f892b2e665a67eae869c243ec5d20e571c2"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/FamilyTraceFields.lean",
+      "sha256": "f90ae485aa06b042da58a6f43490605359452d54afc2538e4daf09968cce7f9f"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/GroundedCubeSeedTarget.lean",
+      "sha256": "42c39e49ac64517c54af77202be09f98487c94e342b9464c84f352c757ff4de8"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/HistoryCouplingSpread.lean",
+      "sha256": "da27591b57b148f0b89d1c4cfcc8d2d954868a84600c858c783ffdfce5e016ed"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/HistoryFreeEnergyComparison.lean",
+      "sha256": "74c5d80caf744df4a3d761ab2328395a2678abd1d0bb02051350733e2eb4319b"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/HistoryLevelZeroContrast.lean",
+      "sha256": "eb7dfa626296f823a37f5fb9cd80fe7d19574d217973fd20ea65e472951da81c"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/IRClaimGeneral.lean",
+      "sha256": "21d7c135980039edcb27dd557d15cbdb744182a066617e77b61fa4cad15b231b"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/IRClaimGeneralDobrushin.lean",
+      "sha256": "843240b70b0bb5b9d1f3d62dc726c40568721213014a47478d57ab1ca77c7a6e"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/IRClaimSharp.lean",
+      "sha256": "23d2996cc2608aeb72def66e0c4187c590411e5db841fe5fd023a2b7d1456c4e"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/IRClaimSharpCore.lean",
+      "sha256": "9300a369d3b58b399d1a464552e174cd6b4708ef86ca892aa357c9914da6df10"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/IRClaimSharpDobrushin.lean",
+      "sha256": "4b6bcf8aa0f80dc6fd5cc93709456fb6e017a4d793be45ae5d26526551e2a40d"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/IRClaimSharpNoBudget.lean",
+      "sha256": "1bcc8b6cd42cba2a480ba65f4ee3a294901d47e4a366459acb96348491b15fd9"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/IRClaimSharpNoBudgetTarget.lean",
+      "sha256": "dbcdb9698230b493db9292ccf7432eeeca11e076af4032fb348c1a2808ea075a"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/IRClaimSharpTarget.lean",
+      "sha256": "f057d55b22b4a15cc6c6fff13431af58eb43e4400b756d183588060ccfbbf72b"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/IRClaimSharpWilson.lean",
+      "sha256": "d6abb85aeaabda43a68eb5120dfdf76006a5744f85cd0b7b72a7bf11ff9c1bae"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/ImportedLorentzGap/Boost.lean",
+      "sha256": "c36652f767dee37ef0aeeb4b9fcd121c7371de64d3cd1a7177e88c09ad955509"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/ImportedLorentzGap/LorentzGap.lean",
+      "sha256": "0aef0cd525197c8800021b31061ee94db2aa36df422911bb12f0f62e6753bee7"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/ImportedLorentzGap/MassGap.lean",
+      "sha256": "d9bf034afd3e9da551eec2194f3e2decf354d7a373e781418db32dd5a66cdaa4"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/LorentzInvariantMassGapBridge.lean",
+      "sha256": "ed490adb83bd41f78c320efbb3ac4b31d465db088147f7f38f5fa61983191d19"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/MatchedDelayedSignedGap.lean",
+      "sha256": "84d89a6c1d57ca866a788ab0dac5df35462c97d8ea05328ae6ab35e4e0e493de"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/MatchedFiniteMomentGapReduction.lean",
+      "sha256": "f6650c1e7bdc514b03f1a52a49f69e74c763dec3b62176f2c2c6359d228bc960"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/MatchedFourOffsetEnvelope.lean",
+      "sha256": "05cc9046e8ae82d993c1116f9e39d34d038e3e4f239060a8012e639ee423245a"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/MatchedNativeFourMarkReturns.lean",
+      "sha256": "d76dc9e63b81d059eb2da7a9755eeda00919f77a904364cb1eb3ca3fff433f99"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/MatchedNativeFutureWord.lean",
+      "sha256": "d6ea4f423064196c8588aa172e9bec887258dbe48adc000c045d4438b829848e"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/MatchedNativePacketAlignment.lean",
+      "sha256": "93059a2114b9b82eeae16acbb1864cb61dba422982bf736d06982b2b5f275bb8"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/MatchedNativeWordAlignment.lean",
+      "sha256": "b13a82d9e3ae34843d3a9ebfabc76d1a93c24a0e80fdb8e77b706e6bdc4ff40e"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/MatchedPointReturns.lean",
+      "sha256": "3bd2f9c529bc4e9af7407454e24779c7b304d411d71bba89029e9bf2f2e9f506"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/MatchedPublicPhaseReadout.lean",
+      "sha256": "763df549883a43d02e8fd0089ec3ab246dd4616cd2eb14b1d01bb1ca7ed45c3f"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/NativeReflectedSlabFirstDifference.lean",
+      "sha256": "3b243894cd957968cd056fc665046f25a72f9f914861c2ede7baf805203ad529"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/NativeWardForwardBandMass.lean",
+      "sha256": "f6159dd31934b04713bdf1049bec8d55a8e0e9bfbc378b558261fe37012060d4"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/NativeWardMatchedWindow.lean",
+      "sha256": "42f725723d4fb518d40e6fd3a0132c925f15f39e216b87576d8cfd9a962654af"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/NativeWardPhysicalEnergyBand.lean",
+      "sha256": "ad56323f36f094332815ccefab0ca69e2c647635fc5848fcba484be873eb29b0"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/NativeWardTraceCompactMeasure.lean",
+      "sha256": "05b059c6f2220b418ca20d56707eb00851da358dd59ea6deef4eef0fba140545"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/NativeWardTraceLowEnergy.lean",
+      "sha256": "727e6672faaacc4aecc60a6ed38789c6601c1a3d24205ab119a153a1c3f622de"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/NativeWardTraceWord.lean",
+      "sha256": "a228a691295b8ab88c9fd15418cf25f2f4c3ba95b613196667f3ef7679b752b7"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/NativeWardVacuumForwardBand.lean",
+      "sha256": "276599e3d5b96b6f355ab660e863dea337465d04742f4b9f77ec3cf4cdf39b62"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/ReflectedSlabTransferTrace.lean",
+      "sha256": "e5d83d6683f00b0a1da1f670d9c62756b5e50732040697db6dcb809c4166c8fa"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/ReflectionCompatiblePointReturns.lean",
+      "sha256": "0395465e31c55e5e448a34d9c5b80ed57e7ef14177652e955f3a4221407dedea"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/ReverseMiddleArrow.lean",
+      "sha256": "f9dbb58d5bfa8b68ca8f25fe36c17a4e3454ad5a60f4476261956a2c614e4a40"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/ReverseMiddleArrowDegeneracy.lean",
+      "sha256": "00bcb85bce51069f984b16c94559e1e18031c42d070fafa470fd8bd70cb32423"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/ReverseMiddleArrowStrongTarget.lean",
+      "sha256": "24979034570732bb07985cfda2c160b369992c0c73c290b6efe25da4c9849728"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/ReverseMiddleArrowTarget.lean",
+      "sha256": "c4126239f9ca71d9282a54f87e5508edd41bd321fc78d777ac7933f07cacbcd2"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/SelectedPhaseGram.lean",
+      "sha256": "56d9a64054b5fbbc22292ccecc432a536f842e6052811ec43a727eef3db0b57d"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/ThreeRegionLoop.lean",
+      "sha256": "016536968a949331f69e0e8124610e35d9b5779527a169d059e4a290ff0017e0"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/ThreeRegionLoopTarget.lean",
+      "sha256": "bcd500982e5ac1ea23111293f918b4872ec64c43d16ef9dde87f8c4a7f03a0e2"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/TwoChainEndpoint.lean",
+      "sha256": "764af803429b4ffc8ce304a6754da37394e9b5ee69332a14b54efcea44f1b60b"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/TwoChainEndpointTarget.lean",
+      "sha256": "6882ed552427f7aa487488c09b737d51b351a793c28bee9ee5f3b9990ed48c71"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/TwoLoopBudget.lean",
+      "sha256": "5266f733557bf34e4aa6c0f1ddca681a7eaab70b45d6287475de50969bd8c963"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WightmanGapCriterion.lean",
+      "sha256": "df4ff9da3b4c543fe18f3587fccc6c38e26e1128e933a914c18d61fcfbebe444"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonBareCylinderRatio.lean",
+      "sha256": "71965eedb722cab1739429953110f529440c8a8265f29d9fabbfcedab96069a6"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonBareTemporalDecrement.lean",
+      "sha256": "3bb171031a96d70d57cb2fa353c34811c8ae82e02a4d442df1839a24c7880e49"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonClippedForwardShift.lean",
+      "sha256": "2af361c7c0abfa662331c466dbf2a622548690a7b85244efe16356c5c3ce8f7f"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonClippedOppositeDecrement.lean",
+      "sha256": "6879b0b6641a39557cef113af44f848e78ae9dd5d998919052da81b5b1317faa"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonClippedWindowMeasure.lean",
+      "sha256": "9a6f536807a4fe820a02953d0a467f9b284cda601ce4734282c26ab654c1e34a"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonComplexSlabThermalDecrement.lean",
+      "sha256": "8399a0856d746c55908cd5ee0a71652270483b4a7cdca76ad122d19ae37b33f7"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonConsecutiveClippingCorrection.lean",
+      "sha256": "ae89bf72f4c363149435e3e16d613896ae1089f504eeb229e726f8d0bdbc9892"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonCubeSeedCoupling.lean",
+      "sha256": "db057bdb1ffc921cda58b6dae4f8f5e3f723e03228e12bd212df8b63f5212923"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonCylinderDefectPressure.lean",
+      "sha256": "91431b6ff4615dc6a3f3da72a39f4e332a8a6c2579d08dbb74f4f4fd1160c27c"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonDirectionalFourOffset.lean",
+      "sha256": "0e7ee2ced220e7ed29100bf15fcc9a06b66fc0815f2a2981ea03c941d2ab7df0"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonForwardDecrementCurvature.lean",
+      "sha256": "f137695e719767e074400dd1c3eb8d1c2535c7f0e2b2345aa1970e80d444e5f8"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonFourMarkLiteralReadout.lean",
+      "sha256": "0f8dc46eaa646980639cd71b2ca5155fbd85897de3d5666182aa09fbb278ccc6"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonFourMarkPressure.lean",
+      "sha256": "2d66f9c5f0c916c61f963b51236916e05856ea4498d1c04200bba07a1c4c27e8"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonLawCorrespondence.lean",
+      "sha256": "0b8038333884a39135f9e8845c6d3f5babade6accafe0b09f9a5c5c416327900"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonMarkedPressureIncrement.lean",
+      "sha256": "aa8d662826d5cca22a31016f29d1dffa6135e812a6f3cc8f7c960db27acaac15"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonMarkedRectangularPressure.lean",
+      "sha256": "7780888a7277f3a2a6ea624789e6f2d9c454389b599b04001aa64607fa9c4746"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonMarkedShorterPeriod.lean",
+      "sha256": "3b0d1823c7ec8cad47094f7081b5977f07a8bd38d0d18cf4c8547696af1d90ca"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonMarkedTransfer.lean",
+      "sha256": "07bf5f3604facc7bb4f9b051d997cf91783a924846d94549f7b04295d9715a3e"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonMatchedBoxSeed.lean",
+      "sha256": "cd340de96451eb2a3297fa99bc2f474416b50271a695b5341c7383593988187a"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonMeshFirstThermalPressure.lean",
+      "sha256": "5313bd28cfe68d31108a1cd566e7a9f1506e0cca2fec97ac21ceca87ab193857"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonNativePacketBackwardArrival.lean",
+      "sha256": "e64b60a49a27c9fcda5f7b76abfcd5b6151a82419c67dd94b35a7f9ca2bc0a65"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonNativePacketForwardCertificate.lean",
+      "sha256": "e23b17c3a43cd6a724c556d49fa3476f4ccb6e8d441e887f751ae0a4df4073b8"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonNativePacketGapCertificates.lean",
+      "sha256": "f3d40592880f68b6b9e1b452f21f560cbcb5e1c2ad2ff7b94cc2cf34c8a7d209"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonNativePlaquetteShorterThermal.lean",
+      "sha256": "244194962fc738fef3b359085b9a13555e6366551ee6aeaaf0102260a929a6b1"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonNativeSlabBackwardArrival.lean",
+      "sha256": "27a89a86e4cebaea9f0b237ee9e9b2d88edc7e0172d7c5208e4b34d037df236c"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonNativeSlabSignedContrast.lean",
+      "sha256": "8c9c3be743d4525b5cccfc97e2ee4cf006975fe86fd60a5834b393eb1a6b69c7"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonNativeSlabThermalBridge.lean",
+      "sha256": "49e9be48051c4be6cfe2c83d3f1e0f78c379436fe5aa404b1f20400effdf3a3f"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonNativeWardPhysicalSignal.lean",
+      "sha256": "08ecccbfce2fb186f49cbdc3f1d550a9c535ef942797490a4d3f9c5211a4598c"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonNativeWordFourMark.lean",
+      "sha256": "7281ffa7232dcd011f3be442262a02abc23fb5bd40035c3bc1c78d32a024c51b"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonOutgoingMixedPressure.lean",
+      "sha256": "dfd7fed113253e51abefb50398992cf571375733bff35b761dd9f520e1fd2121"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonReflectedClippingBounds.lean",
+      "sha256": "cbda3f5b130702db5d66bdd59f7b2af028c011cd6722918ed4628717670b12e0"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonReflectedSoftClippingBudget.lean",
+      "sha256": "56c74b9b3fe5e957baac6532b5d2b15ad63ee9bd7c94289524e036c70a132b58"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonSamePeriodThermalDecrement.lean",
+      "sha256": "1fcff77dc899cdffeb4672a84dbb578eeeaa3bbf7917a5ad1f67535da4d01b6a"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonShiftedSignedShellRecovery.lean",
+      "sha256": "20b7da0690fcdda6beca7ec22837f2f45909477ecbf0cbda188400fa657db5bc"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonShorterIncomingShell.lean",
+      "sha256": "b238e827617c2f0bed6da85f0437ff82f32d02e1b36d61d489a3f693d8f76dd4"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonThermalTransitionRatio.lean",
+      "sha256": "964ef7fc3e33282d023a234e0c5e1b69ea501d0d645208aea312753711d19088"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonThermalTransitionWindow.lean",
+      "sha256": "a9d3278298a1b52103f511c619cc147b7ce4e7b19463aeca1465380b1583df92"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonTimeAxisReconciliation.lean",
+      "sha256": "1f38f54e3d1f226a3a52a2a1e4f991853c48a4c86382f77c05f484ce1efdd37d"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonTwoCylinderPressure.lean",
+      "sha256": "70d42e043a14ab12e6b5d130b8f3d806c9f3936e7186e7f15ce4ff50c828f21b"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge/WilsonVacuumFourOffsetCertificate.lean",
+      "sha256": "5fd849347e818f8db758e9fdbe3510500be2ab08a616c40c837fe40929283e14"
+    },
+    {
+      "path": "submission/november_bridge/NovemberBridge.lean",
+      "sha256": "132e7040f65554dc2fdf5a894fbb3bc8d8d4876456125cc636cc1441bfdeba16"
+    },
+    {
+      "path": "submission/november_bridge/PublishedReceipts/PublishedNativeReadout.lean",
+      "sha256": "61b27ba9ea7ab5de02bed278cb7cc46689159b895992b3009a8d3a35f8d5f629"
+    },
+    {
+      "path": "submission/november_bridge/README.md",
+      "sha256": "dca86c390be3d01c37d03880193a2f0c9d633a915de6cf9b9d2b02d925afb376"
+    },
+    {
+      "path": "submission/november_bridge/lake-manifest.json",
+      "sha256": "d329fb249a1ac8ec0690e895c30c2201a4793880e4231b13779fd0bf31de1097"
+    },
+    {
+      "path": "submission/november_bridge/lakefile.toml",
+      "sha256": "e219422b2c0f8993a84f1a55bed9aab8aa1b7a1c744710b868c7b24a31dba92a"
+    },
+    {
+      "path": "submission/november_bridge/lean-toolchain",
+      "sha256": "2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e"
+    },
+    {
       "path": "submission/october_bridge/.gitignore",
       "sha256": "fde850d24186b6e99c8c0debd641fb3ab85198b109eb66f71a1fea02bd6ea1b3"
     },
