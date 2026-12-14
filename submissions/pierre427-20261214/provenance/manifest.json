@@ -1,0 +1,43 @@
+{
+  "source_repo": "https://github.com/pierre427/solveyangmillsmakenomistakes",
+  "source_commit": "67a73125d2d89a2a5c7f855c3fa81ad669e0b321",
+  "package": "pierre427-20261214",
+  "files": [
+    {
+      "path": "submission/october_bridge/.gitignore",
+      "sha256": "fde850d24186b6e99c8c0debd641fb3ab85198b109eb66f71a1fea02bd6ea1b3"
+    },
+    {
+      "path": "submission/october_bridge/OctoberBridge/SelectedPhaseGram.lean",
+      "sha256": "ea7f635133741f20d57335e58b50723fa32463ea98e5a61e1cbd17a87fd13ee6"
+    },
+    {
+      "path": "submission/october_bridge/OctoberBridge/WightmanGapCriterion.lean",
+      "sha256": "0df410b7aec0534693a296990c2a309b9c922af63fbd1c7cf7fdacd83063082e"
+    },
+    {
+      "path": "submission/october_bridge/OctoberBridge/WilsonPhaseTransport.lean",
+      "sha256": "dd77fde8a40eaf3c749dcdc6dcdb5c6511a2d7875894fd94b1c7897237481737"
+    },
+    {
+      "path": "submission/october_bridge/OctoberBridge.lean",
+      "sha256": "f9dd7150f25b8662bea871ddb973bc2a91664e199d889390abc6fdac565e54c5"
+    },
+    {
+      "path": "submission/october_bridge/README.md",
+      "sha256": "fd2ecfa5a67848cba314842e7c0714e139f169444f1c4494abda6c28655336cc"
+    },
+    {
+      "path": "submission/october_bridge/lake-manifest.json",
+      "sha256": "7d6d45352f22091db47fbb8354ed9c1615754703e65d595f17293f55165cc998"
+    },
+    {
+      "path": "submission/october_bridge/lakefile.toml",
+      "sha256": "e491cbf00dbfafbb04c0db86e1b4d333fc7c371a7539df14c9de2b9f02952f61"
+    },
+    {
+      "path": "submission/october_bridge/lean-toolchain",
+      "sha256": "2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e"
+    }
+  ]
+}

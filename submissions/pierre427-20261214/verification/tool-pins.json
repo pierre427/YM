@@ -1,0 +1,11 @@
+{
+  "lean_toolchain": "leanprover/lean4:v4.32.0",
+  "source_repo": "https://github.com/pierre427/solveyangmillsmakenomistakes",
+  "source_commit": "67a73125d2d89a2a5c7f855c3fa81ad669e0b321",
+  "upstream_pins": {
+    "ym_core": {
+      "repo": "https://github.com/yang-mills-group/OpenAI-YM-20261028.git",
+      "rev": "3456e5e75cf8d4cd558955a5c7638fba2d68f464"
+    }
+  }
+}

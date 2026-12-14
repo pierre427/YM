@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-14",
+  "package": "october_bridge",
+  "source_commit": "67a73125d2d89a2a5c7f855c3fa81ad669e0b321",
+  "lean_toolchain": "leanprover/lean4:v4.32.0",
+  "upstream_pin": "yang-mills-group/OpenAI-YM-20261028@3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "integrity_passed": true,
+  "files_checked": 9,
+  "sorry_hits": 0,
+  "build_target": "OctoberBridge",
+  "build_exit_code": 0,
+  "build_seconds": 7.59,
+  "axioms_observed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "notes": "Verified on macOS with warm .lake cache; all #print axioms outputs strictly standard."
+}

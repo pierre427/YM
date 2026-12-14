@@ -1,0 +1,9 @@
+Pure Yang–Mills bridges and analytic estimates (pierre427-20261214)
+Copyright 2026 Pierre Lamy
+
+This package is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+External Lean dependencies referenced at pinned revisions (not redistributed here):
+- yang-mills-group/OpenAI-YM-20261028 (ym_core) @ 3456e5e75cf8d4cd558955a5c7638fba2d68f464
+- yang-mills-group/OpenAI-YM-20261104 (yang_mills) @ c1bb5a5566b2bad9d593980d470439f815895317
+- leanprover-community/mathlib4 @ 81a5d257c8e410db227a6665ed08f64fea08e997

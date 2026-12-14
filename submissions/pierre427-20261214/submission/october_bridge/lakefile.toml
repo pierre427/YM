@@ -1,0 +1,11 @@
+name = "october_bridge"
+version = "0.1.0"
+defaultTargets = ["OctoberBridge"]
+
+[[lean_lib]]
+name = "OctoberBridge"
+
+[[require]]
+name = "ym_core"
+git = "https://github.com/yang-mills-group/OpenAI-YM-20261028.git"
+rev = "3456e5e75cf8d4cd558955a5c7638fba2d68f464"
